@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Obiettivo su — Editoriali — Chiesa ADI Palermo Noce</title>
+  <meta name="description" content="Gli editoriali della rubrica Obiettivo su della Chiesa ADI Palermo Noce, dal 2010 al 2021." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/editoriali.css" />
+  <link rel="stylesheet" href="css/editoriali.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="header">
+  <div class="container">
+    <nav class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="/brand-assets/logo.png" alt="Logo Chiesa ADI Palermo Noce" />
+        <div class="nav-logo-text">Chiesa ADI Palermo Noce<span>Chiesa Cristiana Evangelica</span></div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="chi-siamo.html">Chi siamo</a></li>
+        <li><a href="attivita.html">Attività</a></li>
+        <li><a href="culti.html">Culti</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="blog.html" class="active">Blog</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+      </ul>
+      <div class="nav-social">
+        <a href="https://www.instagram.com/chiesaadipalermo/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+        <a href="https://www.facebook.com/chiesaadipalermo" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+        <a href="https://www.youtube.com/playlist?list=PLgoU4Pgp_MNgvHWhIfp7NLGrxXuLIQJv3" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+        <a href="https://open.spotify.com/show/7ikDmdK8Y1XODwhmMAkDoq" target="_blank" rel="noopener" aria-label="Spotify"><svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a>
+      </div>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="container">
+    <span class="section-label" style="background:rgba(255,255,255,.15);color:#fff;margin-bottom:.75rem">Editoriali</span>
+    <h1>Obiettivo su</h1>
+    <p>Gli editoriali della nostra comunità dal 2010 al 2021: fatti della città, eventi della chiesa e temi di attualità letti alla luce della Bibbia.</p>
+  </div>
+</div>
+
+<!-- ════════════ BLOG CONTENT ════════════ -->
+<section>
+  <div class="container">
+    <nav class="ed-years" aria-label="Anni"><a href="#anno-2021">2021</a><a href="#anno-2020">2020</a><a href="#anno-2019">2019</a><a href="#anno-2018">2018</a><a href="#anno-2017">2017</a><a href="#anno-2016">2016</a><a href="#anno-2015">2015</a><a href="#anno-2014">2014</a><a href="#anno-2013">2013</a><a href="#anno-2012">2012</a><a href="#anno-2011">2011</a><a href="#anno-2010">2010</a></nav>
+    <div class="ed-year" id="anno-2021">
+      <h2>2021</h2>
+      <div class="ed-list">
+      <a class="ed-card" href="editoriale-con-l-aiuto-di-dio.html">
+        <div class="ed-card-body"><span class="ed-date">25 gennaio 2021</span><h3>Con l&#x27;aiuto di Dio</h3><p>Lo scorso 20 gennaio c&#x27;è stato l&#x27;insediamento del 46° Presidente degli Stati Uniti, J. Biden. Anche in questa circostanza, come nel passato, il neopresidente ha giurato…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-aperti-nonostante-tutto.html">
+        <div class="ed-thumb"><img src="/editoriali-img/porte-aperte-o-meglio-socchiuse.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">11 gennaio 2021</span><h3>Aperti, nonostante tutto...</h3><p>E&#x27; passato ormai quasi un anno da quando si manifestarono i primi casi di contagio da Covid-19 nel nostro Paese. Un anno complicato, difficile, che ha causato problemi e…</p></div>
+      </a>
+      </div>
+    </div>
+    <div class="ed-year" id="anno-2020">
+      <h2>2020</h2>
+      <div class="ed-list">
+      <a class="ed-card" href="editoriale-tempo-di-preghiera.html">
+        <div class="ed-card-body"><span class="ed-date">19 dicembre 2020</span><h3>Tempo di preghiera</h3><p>TEMPO DI PREGHIERA E&#x27;passato ormai quasi un anno da quando si è cominciato a difondere il virus Covid-19. Le ripercussioni di questa pandemia mondiale sono sotto gli…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-porte-aperte-o-meglio-socchiuse.html">
+        <div class="ed-thumb"><img src="/editoriali-img/porte-aperte-o-meglio-socchiuse.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">25 maggio 2020</span><h3>Porte aperte, o meglio...socchiuse!</h3><p>Eh sì, perchè è vero che è stato dato il via libera alla riapertura dei locali di culto dal 18 maggio, ma è anche vero che le restrizioni all&#x27;attività di culto sono così…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-verso-la-fase-due.html">
+        <div class="ed-thumb"><img src="/editoriali-img/verso-la-fase-due.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">27 aprile 2020</span><h3>Verso la fase due</h3><p>Dopo quasi due mesi di restrizioni sulla libertà di movimento e di sospensione della maggior parte delle attività, l&#x27;Italia si avvia verso la cosiddetta &quot;fase due&quot;. A…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-comunicazione.html">
+        <div class="ed-thumb"><img src="/editoriali-img/consegna-mascherine-ospedale-cervello-foto1.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">7 marzo 2020</span><h3>Comunicazione</h3><p>Continua la condivisione on line di video contenenti un messaggio da parte del pastore per tutta la comunità e, da parte dei responsabili del gruppo giovanile, per i…</p></div>
+      </a>
+      </div>
+    </div>
+    <div class="ed-year" id="anno-2019">
+      <h2>2019</h2>
+      <div class="ed-list">
+      <a class="ed-card" href="editoriale-un-grande-passo-per-l-umaniita.html">
+        <div class="ed-thumb"><img src="/editoriali-img/apollo11.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">18 luglio 2019</span><h3>Un grande passo per l&#x27;umaniità...</h3><p>UN GRANDE BALZO PER L&#x27;UMANITA&#x27;... Cinquanta anni fa, il 20 luglio 1969, l&#x27;uomo metteva piede sulla Luna. Tre astronuati americani atterrarono sulla superficie lunare e…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-lasciate-che-i-bambini-vengano-a-me.html">
+        <div class="ed-card-body"><span class="ed-date">30 giugno 2019</span><h3>Lasciate che i bambini vengano a me...!</h3><p>Un pomeriggio trascorso in allegria per la nostra comunità il giorno 29 giugno. Un programma rivolto ai bambini all&#x27;insegna del divertimento, ma anche un segno di…</p></div>
+      </a>
+      </div>
+    </div>
+    <div class="ed-year" id="anno-2018">
+      <h2>2018</h2>
+      <div class="ed-list">
+      <a class="ed-card" href="editoriale-vittoria-o-sconfitta.html">
+        <div class="ed-thumb"><img src="/editoriali-img/vittoria-o-sconfitta.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">18 ottobre 2018</span><h3>Vittoria o sconfitta?</h3><p>Nei giorni scorsi la cronaca cittadina ha puntato i suoi riflettori su Via G. Savagnone, dove si trovano i locali della nostra comunità. Da mesi alcune famiglie avevano…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-cristianesimo-fai-da-te.html">
+        <div class="ed-thumb"><img src="/editoriali-img/cristianesimo-fai-da-te.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">19 settembre 2018</span><h3>Cristianesimo &quot;fai da te&quot;</h3><p>Il &quot;fai da te&quot; è sempre esistito. Nel passato era quasi una necessità per la scarsità delle risorse economiche a disposizione. In seguito per molti è diventato un hobby,…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-si-riprende.html">
+        <div class="ed-thumb"><img src="/editoriali-img/incontro-provinciale-09-2018.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">23 agosto 2018</span><h3>Si riprende</h3><p>Il periodo estivo fa registrare una pausa nelle attività della maggior parte delle persone. Qualche giorno, qualche settimana di ferie consentono di sospendere…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-talvolta-i-sogni-si-avverano.html">
+        <div class="ed-thumb"><img src="/editoriali-img/martin-luther-king.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">4 aprile 2018</span><h3>Talvolta i sogni si avverano</h3><p>Cinquanta anni fa, il 4 aprile 1968, a Memphis, nel Tennessee, veniva assassinato Martin Luther King. Era una pastore battista che aveva dispiegato il suo impegno…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-xxxii-incontro-regionale-giovanile-delle-chiese-a-d-i-della.html">
+        <div class="ed-thumb"><img src="/editoriali-img/palinsesto-32-raduno-regionale.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">23 marzo 2018</span><h3>XXXII° Incontro Regionale Giovanile delle chiese A.D.I. della Sicilia</h3><p>Dal 31 marzo 2018 al 2 aprile 2018, si terrà presso il Palacongressi del Villaggio Mosè (Agrigento) il XXXII Incontro Regionale Giovanile delle Chiese Cristiane…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-anche-un-vangelo-light.html">
+        <div class="ed-thumb"><img src="/editoriali-img/vangelo-light.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">9 marzo 2018</span><h3>Anche un vangelo &quot;light&quot;?</h3><p>Vanno di moda gli alimenti &quot;light&quot;: pochi grassi, pochi zuccheri, niente olio... Per mantenere la linea, per ridurre i livelli di colesterolo e trigliceridi nel sangue,…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-capitale-di-quale-cultura.html">
+        <div class="ed-thumb"><img src="/editoriali-img/palermo-dall-alto.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">5 febbraio 2018</span><h3>Capitale di quale cultura?</h3><p>Il 2018 è l&#x27;anno in cui Palermo è la capitale italiana adella cultura. Sono previste diverse centinaia di eventi (convegni, spettacoli, mostre, ecc.) che…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-un-ministero-per-la-solitudine.html">
+        <div class="ed-thumb"><img src="/editoriali-img/solitudine.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">19 gennaio 2018</span><h3>Un ministero per la solitudine</h3><p>E&#x27; di questi giorni la notizia dell&#x27;istituzione nel Regno Unito di un Ministero per la Solitudine. All&#x27;inizio la notizia può sorprendere o far sorridere, ma se si…</p></div>
+      </a>
+      </div>
+    </div>
+    <div class="ed-year" id="anno-2017">
+      <h2>2017</h2>
+      <div class="ed-list">
+      <a class="ed-card" href="editoriale-xxx-incontro-giovanile-interprovinciale.html">
+        <div class="ed-thumb"><img src="/editoriali-img/banner-incontro-provinciale-2017.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">20 dicembre 2017</span><h3>XXX Incontro Giovanile Interprovinciale</h3><p>CREDENTI CHE PARLANO AL MONDO GUIDATI DALLO SPIRITO SANTO E&#x27; stato questo il tema degli studi biblici presentati in occasione del XXX Incontro Giovanile delle comunità…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-ieri-oggi-domani.html">
+        <div class="ed-thumb"><img src="/editoriali-img/riforma.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">23 ottobre 2017</span><h3>Ieri, oggi, domani</h3><p>IERI. Sono passati 500 anni dall&#x27;inizio della Riforma Protestante. Colleghiamo tale evento al nome di M. Lutero, ma è giusto non ignorare i nomi di altri riformatori…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-il-coraggio-della-coerenza.html">
+        <div class="ed-card-body"><span class="ed-date">17 giugno 2017</span><h3>Il coraggio della coerenza</h3><p>E&#x27; di questi giorni la notizia che l&#x27;ambasciatore americano in Cina si è dimesso dall&#x27;incarico perchè in disaccordo con il Presidente Trump, che ha revocato l&#x27;adesione…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-per-raggiungerne-quanti-piu-possibile.html">
+        <div class="ed-thumb"><img src="/editoriali-img/servizio-traduzione-simultanea.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">22 maggio 2017</span><h3>Per raggiungerne quanti più possibile</h3><p>Dieci giorni dopo l&#x27;ascensione di Gesù al cielo, mentre a Gerusalemme si celebrava la festa di Pentecoste, circa centoventi discepoli di Gesù si trovavano in una sala,…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-il-nostro-8-aprile.html">
+        <div class="ed-thumb"><img src="/editoriali-img/il-dono-di-dio.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">11 aprile 2017</span><h3>Il nostro 8 aprile</h3><p>Questa giornata rimarrà certamente nel ricordo di tutta la comunità! Di attività a carattere evangelistico all&#x27;aperto, sotto la tenda, in locali pubblici ne sono state…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-il-dono-di-dio.html">
+        <div class="ed-thumb"><img src="/editoriali-img/8-aprile-volantino-fronte.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">30 marzo 2017</span><h3>Il dono di Dio</h3><p>Questo è il titolo che è stato scelto per la giornata di evangelizzazione dell&#x27;8 aprile, in Piazza G. Verdi, di fronte al Teatro Massimo, organizzata dalla nostra…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-vicini-a-chi-e-lontano.html">
+        <div class="ed-thumb"><img src="/editoriali-img/vicini-a-chi-e-lontano.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">6 marzo 2017</span><h3>Vicini a chi è lontano</h3><p>Si concretizza un nuovo servizio offerto dalla nostra comunità: la possibilità di vedere il video dei momenti salienti dei nostri culti domenicali. Questo servizio è…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-palermo-la-cultura-i-valori-della-fede.html">
+        <div class="ed-thumb"><img src="/editoriali-img/teatro-massimo-tricolore-sitochiesa-photo-by-marco-arata.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">1 febbraio 2017</span><h3>Palermo, la cultura, i valori della fede</h3><p>Palermo è stata dichiarata &quot;Capitale italiana della cultura del 2018&quot;. Sicuramente un riconoscimento prestigioso, che porta alla ribalta la nostra città per dei valori…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-il-miracolo-della-pentecoste.html">
+        <div class="ed-card-body"><span class="ed-date">10 gennaio 2017</span><h3>Il miracolo della Pentecoste</h3><p>In occasione della festività ebraica della Pentecoste lo Spirito Santo discese sui circa centoventi discepoli di Gesù che si trovavano a Gerusalemme, raccolti insieme in…</p></div>
+      </a>
+      </div>
+    </div>
+    <div class="ed-year" id="anno-2016">
+      <h2>2016</h2>
+      <div class="ed-list">
+      <a class="ed-card" href="editoriale-xxix-incontro-giovanile-interprovinciale.html">
+        <div class="ed-thumb"><img src="/editoriali-img/palinsesto-dirette-xxix-incontro-interprovinciale.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">23 dicembre 2016</span><h3>Xxix incontro giovanile interprovinciale</h3><p>Dal 24 al 26 dicembre 2016 si terrà a Palermo presso l&#x27;Astoria Palace Hotel il XXIX Incontro Giovanile delle comunità delle province di Palermo e Trapani delle A.D.I..…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-da-tutte-le-nazioni.html">
+        <div class="ed-thumb"><img src="/editoriali-img/da-tutte-le-nazioni.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">29 settembre 2016</span><h3>Da tutte le nazioni...</h3><p>Giovanni, l&#x27;Apostolo, vide &quot;una folla immensa che nessuno poteva contare, proveniente da tutte le nazioni, tribù, popoli e lingue, che stava in piedi davanti al trono e…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-a-mondello.html">
+        <div class="ed-thumb"><img src="/editoriali-img/mondello-2016-1.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">31 luglio 2016</span><h3>A Mondello...</h3><p>...c&#x27;è la spiaggia dei palermitani. A Mondello si va per fare una passeggiata, per mangiare un panino, per prendere un gelato. A Mondello siamo stati anche quest&#x27;anno…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-battesimi.html">
+        <div class="ed-thumb"><img src="/editoriali-img/battesimi-luglio-2016-res800.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">11 luglio 2016</span><h3>Battesimi</h3><p>Gesù disse: &quot;Andate per tutto il mondo, predicate il vangelo a ogni creatura. Chi avrà creduto e sarà stato battezzato sarà salvato&quot; (Marco 16:15,16) . A duemila anni di…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-in-giro-per-la-citta.html">
+        <div class="ed-thumb"><img src="/editoriali-img/in-giro-per-la-citta.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">15 giugno 2016</span><h3>In giro per la città</h3><p>Ci possono essere tante ragioni per andare in giro per la città. Il turista va in giro per visitare musei e vedere monumenti; la pattuglia dei carabinieri o della…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-fui-straniero-e-mi-accoglieste.html">
+        <div class="ed-thumb"><img src="/editoriali-img/corso-italiano-2016.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">4 giugno 2016</span><h3>Fui straniero e mi accoglieste</h3><p>In questi giorni si è concluso il secondo anno di insegnamento della lingua italiana per gli stranieri tenutosi nella nostra comunità. E&#x27; un corso rivolto a credenti…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-smart-people.html">
+        <div class="ed-card-body"><span class="ed-date">13 maggio 2016</span><h3>Smart people</h3><p>Nella lingua inglese l&#x27;aggettivo &quot;smart&quot; significa &quot;intelligente&quot;. E&#x27; un aggettivo che ultimamente è molto usato per caratterizzare le funzionalità di molti apparecchi,…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-sacro-e-profano.html">
+        <div class="ed-thumb"><img src="/editoriali-img/sacro-e-profano.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">25 marzo 2016</span><h3>Sacro e profano</h3><p>Spesso questi due aggettivi si usano in contrapposizione tra loro per tracciare una netta linea di demarcazione tra attività di natura diversa. Rientrano nel &quot;sacro&quot; le…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-xxx-incontro-regionale-giovanile-delle-chiese-a-d-i-della-si.html">
+        <div class="ed-thumb"><img src="/editoriali-img/locandina-radio-raduno-regionale-2016.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">18 marzo 2016</span><h3>XXX° Incontro Regionale Giovanile delle chiese A.D.I. della Sicilia</h3><p>Dal 26 al 28 Marzo 2016, si terrà presso lo Sport Village di Agrigento il XXX Incontro Regionale Giovanile delle Chiese Cristiane Evangeliche associate alle &quot;Assemblee…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-battesimi-2.html">
+        <div class="ed-thumb"><img src="/editoriali-img/foto-battesimi-2016-1.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">18 gennaio 2016</span><h3>Battesimi</h3><p>La giornata del 17 gennaio 2016 rimarrà una data importante nella vita dei 14 membri della nostra comunità che in tale giorno hanno ubbidito al comandamento di Gesù…</p></div>
+      </a>
+      </div>
+    </div>
+    <div class="ed-year" id="anno-2015">
+      <h2>2015</h2>
+      <div class="ed-list">
+      <a class="ed-card" href="editoriale-due-contributi-interessanti.html">
+        <div class="ed-thumb"><img src="/editoriali-img/relazione-musica-nella-chiesa.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">28 dicembre 2015</span><h3>Due contributi interessanti</h3><p>Dal 24 al 26 dicembre si è tenuto al San Paolo Palace Hotel il consueto Incontro Giovanile delle province di Palermo e Trapani , giunto quest&#x27;anno alla ventottesima…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-xxviii-incontro-giovanile-interprovinciale.html">
+        <div class="ed-thumb"><img src="/editoriali-img/banner-incontro-interprovinciale-giovanile-2015.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">22 dicembre 2015</span><h3>Xxviii incontro giovanile interprovinciale</h3><p>Dal 24 al 26 dicembre 2015 si terrà a Palermo presso il San Paolo Palace Hotel il XXVIII Incontro Giovanile delle comunità delle province di Palermo, Trapani,…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-un-precursore-della-riforma.html">
+        <div class="ed-thumb"><img src="/editoriali-img/monumento-jan-hus.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">9 dicembre 2015</span><h3>Un precursore della riforma</h3><p>Nel 2015 ricorre il sesto centenario della morte di Jan Hus. Quando si parla di Riforma Protestante si pensa subito a Lutero, a Zwingli, a Calvino, ma prima che…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-culto-di-lode-ed-evangelizzazione.html">
+        <div class="ed-thumb"><img src="/editoriali-img/locandina-colore-evangelizzazione-dic-2015.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">27 novembre 2015</span><h3>Culto di lode ed evangelizzazione</h3><p>C ULTO DI LODE ED EVANGELIZZAZIONE Venerdì 11 dicembre 2015 alle 21:15 si terrà nella nostra comunità un culto speciale di lode ed evangelizzazione. Nel corso della…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-quel-che-nuoce-veramente.html">
+        <div class="ed-thumb"><img src="/editoriali-img/circolare-buffarini-guidi.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">5 novembre 2015</span><h3>Quel che nuoce veramente</h3><p>Il 9 aprile 1935 l&#x27;allora Sottosegretario del Ministero dell&#x27;Interno Buffarini-Guidi emanò una circolare che metteva al bando il culto delle chiese pentecostali.…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-la-nostra-gara.html">
+        <div class="ed-thumb"><img src="/editoriali-img/partenza-targa-florio.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">19 ottobre 2015</span><h3>La nostra gara</h3><p>Il 16 ottobre è partita da Palermo l&#x27;edizione della &quot;Targa Florio Classic&quot;, una riedizione della corsa automobilistica su strada più antica del mondo. L&#x27;uomo ha sempre…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-bisogni-veri-e-necessita-indotte.html">
+        <div class="ed-card-body"><span class="ed-date">14 settembre 2015</span><h3>Bisogni veri e necessità indotte</h3><p>Ogni persona ha una serie di bisogni essenziali da dover soddisfare per poter vivere. Si va dai bisogni puramente biologici (aria, acqua, cibo) a quelli di natura…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-battesimi-3.html">
+        <div class="ed-thumb"><img src="/editoriali-img/battesimi-giugno-2015.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">30 giugno 2015</span><h3>Battesimi</h3><p>Giornata di festa per la chiesa il 28 giugno scorso. Si è svolto infatti un servizio battesimale e dieci nuovi credenti si sono aggiunti ai membri della nostra comunità.…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-vita-in-abbondanza.html">
+        <div class="ed-card-body"><span class="ed-date">28 maggio 2015</span><h3>Vita in abbondanza</h3><p>Gesù disse: &quot;Io sono venuto perchè abbiano la vita e l&#x27;abbiano in abbondanza&quot; (Giov. 10:10) . C&#x27;è oggi una diffusa scuola di pensiero che sostiene che la religione sia…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-emergenza-senza-fine.html">
+        <div class="ed-thumb"><img src="/editoriali-img/migranti-eritrea-palermo.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">16 aprile 2015</span><h3>Emergenza senza fine</h3><p>Arrivano ogni giorno a centinaia. Navi militari e mercantili li raccolgono da barconi e gommoni spesso alla deriva e li &quot;scaricano&quot; nei vari porti della Sicilia. Vengono…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-rinnovata-speranza.html">
+        <div class="ed-card-body"><span class="ed-date">3 febbraio 2015</span><h3>Rinnovata speranza</h3><p>L&#x27;elezione del nuovo Presidente della Repubblica, Sergio Mattarella, sembra aver portato un po&#x27; di speranza nel cuore degli Italiani. Una speranza generata dalla figura…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-per-non-dimenticare.html">
+        <div class="ed-card-body"><span class="ed-date">27 gennaio 2015</span><h3>Per non dimenticare</h3><p>E&#x27; certamente meritoria l&#x27;iniziativa di istituire una giornata per ricordare la Shoah, l&#x27;orrore dei campi di sterminio e le sofferenze indicibili di milioni di ebrei e…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-le-stragi-sono-tutte-uguali.html">
+        <div class="ed-card-body"><span class="ed-date">12 gennaio 2015</span><h3>Le stragi sono tutte uguali</h3><p>Nei giorni scorsi l&#x27;attenzione dell&#x27;opinione pubblica è stata calamitata dall&#x27;attentato alla redazione del giornale francese &quot;Charlie Hebdo&quot;. Abbiamo seguito in tempo…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-quota-centomila.html">
+        <div class="ed-thumb"><img src="/editoriali-img/contatore.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">3 gennaio 2015</span><h3>Quota centomila</h3><p>Il numero degli ingressi nel sito della nostra comunità ha raggiunto e superato quota centomila. Gli scopi per i quali è stato realizzato questo sito si possono…</p></div>
+      </a>
+      </div>
+    </div>
+    <div class="ed-year" id="anno-2014">
+      <h2>2014</h2>
+      <div class="ed-list">
+      <a class="ed-card" href="editoriale-battesimi-4.html">
+        <div class="ed-thumb"><img src="/editoriali-img/battesimi-novembre-2014-pano.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">17 novembre 2014</span><h3>Battesimi</h3><p>Nel consueto clima di festa che caratterizza queste giornate, domenica 16 novembre nella nostra comunità si è tenuto un culto di battesimi. Sono stati 12 i neofiti scesi…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-quali-armi.html">
+        <div class="ed-thumb"><img src="/editoriali-img/armi.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">27 agosto 2014</span><h3>Quali armi?</h3><p>Gesù disse: &quot;Voi udrete parlare di guerre e di rumori di guerre,...&quot; (Matt. 24:6) . In varie parti del mondo ci sono conflitti in atto: lotte tra varie fazioni…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-fui-straniero-e-mi-accoglieste-2.html">
+        <div class="ed-thumb"><img src="/editoriali-img/17-07-14-nigeria-1-res.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">4 agosto 2014</span><h3>Fui straniero e mi accoglieste</h3><p>&quot;FUI STRANIERO E MI ACCOGLIESTE...&quot; Il problema dei migranti che raggiungono le nostre coste ha assunto ormai proporzioni enormi. E&#x27; gente che scappa dalla guerra, dalla…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-in-superficie-o-in-profondita.html">
+        <div class="ed-thumb"><img src="/editoriali-img/eleganza-marina.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">8 luglio 2014</span><h3>In superficie o in profondità?</h3><p>Con l&#x27;arrivo della stagione estiva la gente torna a mare. Alcuni si fermano a prendere il sole sul litorale, ma la maggior parte delle persone si tuffa in acqua. Chi non…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-bene-e-male.html">
+        <div class="ed-card-body"><span class="ed-date">2 giugno 2014</span><h3>Bene e male</h3><p>Ogni anno, in primavera, si tiene a Torino il Salone Internazionale del Libro. Il tema della mostra di quest&#x27;anno è stato: &quot;Il Bene&quot;. Di bene si può parlare da tanti…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-doni-di-dio.html">
+        <div class="ed-card-body"><span class="ed-date">14 aprile 2014</span><h3>Doni di Dio</h3><p>La Corte Costituzionale qualche giorno fa ha dichiarato illegittimo il divieto di fecondazione eterologa sancito dalla legge 40 del 2004. Questo significa in pratica che…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-dio-ama-palermo.html">
+        <div class="ed-thumb"><img src="/editoriali-img/stand-pa-ama-pa.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">23 marzo 2014</span><h3>Dio ama Palermo</h3><p>Questo è il messaggio che abbiamo cercato di comunicare durante i tre giorni della manifestazione &quot;Palerrmo ama Palermo&quot; . Sappiamo che l&#x27;amore di Dio si spande verso…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-palermo-ama-palermo.html">
+        <div class="ed-thumb"><img src="/editoriali-img/locandina-pa-ama-pa.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">9 marzo 2014</span><h3>Palermo ama Palermo</h3><p>Nei giorni 21, 22 e 23 marzo si è tenuta a Palermo, al Politeama, la manifestazione &quot;Palermo ama Palermo&quot;, che, nelle intenzioni degli organizzatori, voleva essere un…</p></div>
+      </a>
+      </div>
+    </div>
+    <div class="ed-year" id="anno-2013">
+      <h2>2013</h2>
+      <div class="ed-list">
+      <a class="ed-card" href="editoriale-la-cicala.html">
+        <div class="ed-thumb"><img src="/editoriali-img/la-cicala.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">1 agosto 2013</span><h3>La cicala</h3><p>Due amici camminavano a New York, nella zona di Times Square. Era circa l’ora di pranzo e le strade erano affollate di persone e di automobili. C’era un gran frastuono…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-battesimi-5.html">
+        <div class="ed-thumb"><img src="/editoriali-img/battesimi-giugno-2013.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">30 giugno 2013</span><h3>Battesimi</h3><p>Domenica 30 giugno si è rinnovata nella nostra comunità la gioia di celebrare un culto di battesimi. Sono stati 10 i fedeli che in questa circostanza sono scesi nelle…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-quando-siamo-nelle-tenebre.html">
+        <div class="ed-thumb"><img src="/editoriali-img/tenebre.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">2 marzo 2013</span><h3>Quando siamo nelle tenebre</h3><p>Nella Bibbia le tenebre sono spesso il simbolo del male, del peccato, dell&#x27;ignoranza. Le tenebre si contrappongono alla luce, che è Gesù (Giov. 8:12). Ma in Isaia 50:10…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-giornata-della-raccolta-alimentare-contro-la-fame-in-italia.html">
+        <div class="ed-thumb"><img src="/editoriali-img/giornata-raccolta-alimentare.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">1 marzo 2013</span><h3>Giornata della Raccolta Alimentare contro la Fame in Italia</h3><p>Cari fratelli e sorelle, domani 2 Marzo si svolgerà in tutta Italia la &quot;Giornata della Raccolta Alimentare contro la Fame in Italia&quot; (…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-xxv-incontro-giovanile-interprovinciale.html">
+        <div class="ed-thumb"><img src="/editoriali-img/phoca-thumb-l-mg-9715.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">6 gennaio 2013</span><h3>Xxv incontro giovanile interprovinciale</h3><p>Dal 24 al 26 dicembre 2012 si è tenuto presso il Saracen Sand Village di Isola delle Femmine (PA) il XXV Incontro Giovanile delle comunità delle province di Palermo,…</p></div>
+      </a>
+      </div>
+    </div>
+    <div class="ed-year" id="anno-2012">
+      <h2>2012</h2>
+      <div class="ed-list">
+      <a class="ed-card" href="editoriale-missione-in-albania.html">
+        <div class="ed-thumb"><img src="/editoriali-img/albania.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">18 dicembre 2012</span><h3>Missione in Albania</h3><p>Dal 5 al 10 dicembre 2012 quattordici membri delle comunità ADI della Sicilia si sono recati in Albania per una breve missione nell&#x27;ambito delle attività programmate dal…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-il-trofeo-piu-ambito.html">
+        <div class="ed-thumb"><img src="/editoriali-img/champions.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">6 ottobre 2012</span><h3>Il trofeo più ambito!</h3><p>In giro per l&#x27;Italia, la Coppa della Champions League di calcio è arrivata anche a Palermo. Esposta nei pressi dello Stadio Barbera, è stata ammirata e fotografata da…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-dove-trovarlo.html">
+        <div class="ed-thumb"><img src="/editoriali-img/pubblicita.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">16 settembre 2012</span><h3>Dove trovarlo?</h3><p>La Sicilia è in piena campagna elettorale. Alla fine di ottobre bisognerà eleggere il nuovo Presidente della Regione e l&#x27;Assemblea Regionale. Le nostre città sono…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-purche-la-camera-sia-pulita.html">
+        <div class="ed-thumb"><img src="/editoriali-img/letti-puliti.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">3 settembre 2012</span><h3>Purchè la camera sia pulita...</h3><p>Un recente sondaggio condotto sulla pulizia degli hotel ha rivelato che gli alberghi di Palermo sono ai primissimi posti in questa speciale graduatoria. In Italia solo…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-hai-la-prenotazione.html">
+        <div class="ed-thumb"><img src="/editoriali-img/hotel.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">1 agosto 2012</span><h3>Hai la prenotazione?</h3><p>Agosto, mese delle vacanze. Anche se la crisi economica costringe molti a rimanere a casa, c&#x27;è sempre un consistente numero di persone che in questo periodo può…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-battesimi-6.html">
+        <div class="ed-thumb"><img src="/editoriali-img/battesimi-giugno-2012.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">1 luglio 2012</span><h3>Battesimi</h3><p>Domenica 1 Luglio è stata per la comunità una di quelle giornate di festa caratterizzate dalla celebrazione dei battesimi. Sono stati nove i credenti che in questa…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-vent-anni-dopo.html">
+        <div class="ed-thumb"><img src="/editoriali-img/venti-anni-strage-capaci.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">23 maggio 2012</span><h3>Vent&#x27;anni dopo</h3><p>Palermo, 23 maggio 2012, ore 17.58. In Via Notarbartolo risunonano le note del silenzio fuori ordinanza: la città di Palermo e l&#x27;Italia tutta hanno ricordato il giudice…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-le-note-della-fede-al-golden.html">
+        <div class="ed-thumb"><img src="/editoriali-img/le-note-della-fede-resized.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">21 marzo 2012</span><h3>&quot;Le note della fede&quot; al Golden</h3><p>&quot;Cantate con gioia a Dio nostra forza; mandate grida di allegrezza all&#x27;Iddio di Giacobbe! Intonate un salmo e fate risuonare il cembalo, l&#x27;arpa deliziosa, col saltero&quot; .…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-tempi-difficili.html">
+        <div class="ed-thumb"><img src="/editoriali-img/paura.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">21 febbraio 2012</span><h3>Tempi difficili</h3><p>Dire che stiamo vivendo tempi difficili è una cosa tanto ovvia da sembrare addirittura banale. Siamo nel pieno della più grave crisi economica dal dopoguerra in poi:…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-a-costo-della-propria-vita.html">
+        <div class="ed-thumb"><img src="/editoriali-img/concordia.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">20 gennaio 2012</span><h3>A costo della propria vita</h3><p>Di tragedie e disastri è costellata la storia del genere umano. Guerre, terremoti, alluvioni, uragani, incendi, naufragi occupano spesso le prime pagine dei giornali.…</p></div>
+      </a>
+      </div>
+    </div>
+    <div class="ed-year" id="anno-2011">
+      <h2>2011</h2>
+      <div class="ed-list">
+      <a class="ed-card" href="editoriale-per-tutto-l-anno.html">
+        <div class="ed-thumb"><img src="/editoriali-img/paese-trentino.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">29 dicembre 2011</span><h3>Per tutto l&#x27;anno</h3><p>Generalmente quando si entra a contatto con qualcosa di nuovo, quando si comincia una nuova attività, quando si intraprende una nuova relazione, c&#x27;è sempre molto…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-sette-miliardi-di-anime.html">
+        <div class="ed-thumb"><img src="/editoriali-img/campo-grano.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">2 novembre 2011</span><h3>Sette miliardi di anime</h3><p>In questi giorni la popolazione sulla Terra ha toccato quota sette miliardi di persone. Probabilmente qualche tempo fa i giornali avrebbero titolato la notizia dicendo…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-la-fine-di-gheddafi.html">
+        <div class="ed-thumb"><img src="/editoriali-img/manifestanti-libia.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">21 ottobre 2011</span><h3>La fine di Gheddafi</h3><p>Che la sorte del regime di Gheddafi fosse ormai segnata si era capito già da diversi mesi. Quale sarebbe stata la sorte della persona era cosa meno prevedibile. Avrebbe…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-la-visita-del-presidente.html">
+        <div class="ed-thumb"><img src="/editoriali-img/auto-presidente-palermo.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">9 settembre 2011</span><h3>La visita del Presidente</h3><p>Nei giorni 8 e 9 settembre il Presidente della Repubblica G. Napolitano ha visitato la nostra città. Nei giorni immediatamente precedenti l&#x27;evento, le strade lungo le…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-schiacciati-dai-debiti.html">
+        <div class="ed-thumb"><img src="/editoriali-img/foto-euro.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">7 agosto 2011</span><h3>Schiacciati dai debiti</h3><p>Nonostante ci troviamo nel periodo estivo molti governi e molti ministri dell&#x27;economia non sono in vacanza. Si susseguono continue riunioni perchè la situazione…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-battesimi-7.html">
+        <div class="ed-thumb"><img src="/editoriali-img/battesimi-giugno-2011.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">27 giugno 2011</span><h3>Battesimi</h3><p>Domenica 26 giugno è stata una giornata di festa per la nostra comunità, come sempre quando abbiamo un culto di battesimi. Sono stati dodici i credenti che sono scesi…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-la-benedizione-della-lode.html">
+        <div class="ed-thumb"><img src="/editoriali-img/chiusura-corale-2011.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">6 giugno 2011</span><h3>La benedizione della lode</h3><p>Domenica 5 Giugno, nl corso del culto mattutino, a conclusione dell&#x27;attività annuale, il coro della nostra comunità ha presentato alcuni inni. In un clima di lode, di…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-xxv-incontro-regionale-giovanile.html">
+        <div class="ed-thumb"><img src="/editoriali-img/agrigento-2011.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">26 aprile 2011</span><h3>Xxv incontro regionale giovanile</h3><p>Dal 23 al 25 aprile si è tenuto presso il Palacongressi di Agrigento il XXV Incontro Regionale Giovanile delle Chiese A.D.I. Il tema dell&#x27;Incontro è stato: &quot;Non…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-in-occasione-dei-150-anni-dell-unita-d-italia.html">
+        <div class="ed-thumb"><img src="/editoriali-img/bandiera-italiana-bibbia.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">15 marzo 2011</span><h3>In occasione dei 150 anni dell&#x27;unità d&#x27;Italia</h3><p>Talvolta le vicende spirituali si intersecano con quelle politiche. Nei decenni che precedettero l&#x27;unità d&#x27;Italia molti patrioti furono costretti all&#x27;esilio e in paesi…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-il-sale-della-terra.html">
+        <div class="ed-thumb"><img src="/editoriali-img/saline.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">26 febbraio 2011</span><h3>Il sale della terra</h3><p>&quot;Voi siete il sale della terra..., voi siete la luce del mondo&quot; (Matteo 5:13,14). Furono le parole che Gesù pronunciò nel famoso Sermone sul Monte. Queste parole ci…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-i-cerchi-in-lega-sono-un-optional-le-ruote-no.html">
+        <div class="ed-thumb"><img src="/editoriali-img/cerchioni.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">4 febbraio 2011</span><h3>I cerchi in lega sono un optional, le ruote no!</h3><p>Chi compra un’automobile ha la possibilità di scegliere quanti e quali optional acquistare. Si tratta, come ben sappiamo, di oggetti e apparecchiature che contribuiscono…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-battesimi-8.html">
+        <div class="ed-thumb"><img src="/editoriali-img/battesimi-gennaio-2010.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">9 gennaio 2011</span><h3>Battesimi</h3><p>Domenica 9 gennaio è stata una giornata di grande festa per la nostra comunità. Quindici fedeli sono scesi nelle acque della vasca battesimale per testimoniare…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-benvenuto-2011.html">
+        <div class="ed-thumb"><img src="/editoriali-img/capodanno-2011.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">1 gennaio 2011</span><h3>Benvenuto 2011</h3><p>Anche quest&#x27;anno la sera del 31 dicembre ha visto raccolto un buon numero di fedeli in chiesa per il passaggio dal vecchio al nuovo anno. Ci siamo incontrati intorno…</p></div>
+      </a>
+      </div>
+    </div>
+    <div class="ed-year" id="anno-2010">
+      <h2>2010</h2>
+      <div class="ed-list">
+      <a class="ed-card" href="editoriale-xxiii-incontro-giovanile.html">
+        <div class="ed-thumb"><img src="/editoriali-img/raduno-terrasini-2010.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">27 dicembre 2010</span><h3>Xxiii incontro giovanile</h3><p>Nei giorni 25 e 26 dicembre si è svolto presso &quot;La Perla del Golfo&quot; di Terrasini il XXIII Incontro Giovanile, originariamente riservato ai giovani delle comunità della…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-il-dono-della-vita.html">
+        <div class="ed-thumb"><img src="/editoriali-img/donazione.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">26 novembre 2010</span><h3>Il dono della vita</h3><p>Domenica 28 novembre un certo numero di fedeli è venuto in chiesa non solo per partecipare al culto domenicale, ma anche per effettuare la propria donazione di sangue.…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-una-serata-diversa.html">
+        <div class="ed-thumb"><img src="/editoriali-img/senza-fissa-dimora.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">15 novembre 2010</span><h3>Una serata diversa</h3><p>Domenica 14 novembre, ore 21.00. Mi trovo alla Stazione Centrale, non devo partire e non aspetto alcun treno in arrivo. Mi incontro con un gruppo di fedeli della…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-a-a-a-notizia-buona-cercasi.html">
+        <div class="ed-thumb"><img src="/editoriali-img/quotidiani.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">23 ottobre 2010</span><h3>A.A.A. Notizia buona cercasi</h3><p>Sfogliando le pagine dei giornali non è facile trovarvi buone notizie. Vi si parla di contese politiche, di corruzione, di guerre, di disastri ambientali, di crisi…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-l-albero-si-riconosce-dal-frutto.html">
+        <div class="ed-thumb"><img src="/editoriali-img/arance.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">29 settembre 2010</span><h3>L&#x27;albero si riconosce dal frutto</h3><p>Una ragazza di 15 anni uccisa dallo zio in provincia di Taranto. Un uomo di 39 anni a Moncalieri (TO) tenta di uccidere a bastonate padre e madre, causando loro gravi…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-i-cristiani-gente-comune-o-forse-no.html">
+        <div class="ed-thumb"><img src="/editoriali-img/gente.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">19 settembre 2010</span><h3>I cristiani, gente comune. O forse no...?</h3><p>I CRISTIANI, GENTE COMUNE. O FORSE NO...? I cristiani né per regione, né per voce, né per costumi sono da distinguere dagli altri uomini. Infatti, non abitano città…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-senza-confini.html">
+        <div class="ed-thumb"><img src="/editoriali-img/bibbia.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">4 settembre 2010</span><h3>Senza confini</h3><p>&quot;Io ho visto che ogni cosa perfetta ha un limite, ma il tuo comandamento ha una estensione infinita&quot; (Salmo 119:96) E&#x27; l&#x27;espressione ammirata dell&#x27;autore del più lungo…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-consigli-per-le-vacanze.html">
+        <div class="ed-thumb"><img src="/editoriali-img/favignana-cala-rossa.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">1 agosto 2010</span><h3>Consigli per le vacanze</h3><p>Agosto è tradizionalmente il mese delle vacanze. Molti si spostano per periodi più o meno lunghi verso i luoghi di villeggiatura o per andare a trovare parenti o amici.…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-scb.html">
+        <div class="ed-thumb"><img src="/editoriali-img/attestati-scb.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">3 luglio 2010</span><h3>Scb</h3><p>ULTIMO GIORNO DI SCUOLA... Sabato 3 luglio, con la consegna nella nostra comunità degli attestati di frequenza, si è concluso il corso triennale di Scuola di Cultura…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-fuori-con-disonore.html">
+        <div class="ed-thumb"><img src="/editoriali-img/lacrime-quagliarella.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">24 giugno 2010</span><h3>Fuori con disonore</h3><p>L&#x27;Italia subito fuori dal mondiale di calcio. Finisce ultima nel suo girone e rimedia una figuraccia. Stessa sorte è toccata pure alla Francia. Il che significa che le…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-orgoglio-o-vergogna.html">
+        <div class="ed-thumb"><img src="/editoriali-img/cavalli-politeama.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">15 giugno 2010</span><h3>Orgoglio o vergogna?</h3><p>Sabato 19 giugno si è tenuto a Palermo il &quot;gay-pride&quot;, festa dell&#x27;&quot;orgoglio omosessuale&quot;. E&#x27; stata una manifestazione a carattere regionale con corteo, incontri, musica,…</p></div>
+      </a>
+      <a class="ed-card" href="editoriale-tenda-di-evangelizzazione.html">
+        <div class="ed-thumb"><img src="/editoriali-img/tenda1-img-5061.jpg" alt="" loading="lazy" /></div><div class="ed-card-body"><span class="ed-date">31 maggio 2010</span><h3>Tenda di evangelizzazione</h3><p>Dal 22 al 28 Maggio è stata installata a Piazza Zisa la tenda di evangelizzazione. Questa attività mancava da diversi anni nella nostra comunità per vari motivi.…</p></div>
+      </a>
+      </div>
+    </div>
+    <div class="text-center mt-4"><a href="blog.html" class="btn btn-outline-blue">← Torna al blog</a></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <img src="/brand-assets/logo.png" alt="Logo" />
+          <div class="footer-logo-text">Chiesa ADI Palermo Noce<span>Chiesa Cristiana Evangelica</span></div>
+        </div>
+        <p>Una comunità cristiana evangelica nel cuore di Palermo.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/chiesaadipalermo/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+          <a href="https://www.facebook.com/chiesaadipalermo" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+          <a href="https://www.youtube.com/playlist?list=PLgoU4Pgp_MNgvHWhIfp7NLGrxXuLIQJv3" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+          <a href="https://open.spotify.com/show/7ikDmdK8Y1XODwhmMAkDoq" target="_blank" rel="noopener" aria-label="Spotify"><svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Pagine</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="chi-siamo.html">Chi siamo</a></li>
+          <li><a href="attivita.html">Attività</a></li>
+          <li><a href="culti.html">Culti</a></li>
+          <li><a href="galleria.html">Galleria</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contatti.html">Contatti</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categorie Blog</h4>
+        <ul>
+          <li><a href="blog.html">Meditazioni</a></li>
+          <li><a href="blog.html">Studi Biblici</a></li>
+          <li><a href="blog.html">Attualità</a></li>
+          <li><a href="blog.html">Aiuto Spirituale</a></li>
+          <li><a href="blog.html">Biografie Bibliche</a></li>
+          <li><a href="blog.html">Storia Biblica</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contatti</h4>
+        <ul>
+          <li><a href="https://maps.google.com/?q=Via+G.+Savagnone+13+Palermo" target="_blank" rel="noopener">Via G. Savagnone, 13<br>Palermo</a></li>
+          <li><a href="tel:091303296">091 303296</a></li>
+          <li><a href="contatti.html">Scrivici</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2024 Chiesa ADI Palermo Noce. Tutti i diritti riservati.</span>
+      <span>Parte delle <a href="https://www.adi.it" target="_blank" rel="noopener">Assemblee di Dio in Italia</a></span>
+      <span><a href="cookie-policy.html">Cookie Policy</a></span>
+    </div>
+  </div>
+</footer>
+
+<script type="text/javascript" src="https://embeds.iubenda.com/widgets/7d039058-a95b-4390-b3ff-5e0c90e2f912.js"></script>
+</body>
+</html>
