@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galleria — Chiesa ADI Palermo Noce</title>
+  <meta name="description" content="Le foto degli eventi e delle attività della Chiesa ADI Palermo Noce dal 2003 al 2019." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/galleria.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="header">
+  <div class="container">
+    <nav class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="/brand-assets/logo.png" alt="Logo Chiesa ADI Palermo Noce" />
+        <div class="nav-logo-text">
+          Chiesa ADI Palermo Noce
+          <span>Chiesa Cristiana Evangelica</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="chi-siamo.html">Chi siamo</a></li>
+        <li><a href="attivita.html">Attività</a></li>
+        <li><a href="culti.html">Culti</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+      </ul>
+      <div class="nav-social">
+        <a href="https://www.instagram.com/chiesaadipalermo/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+        <a href="https://www.facebook.com/chiesaadipalermo" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+        <a href="https://www.youtube.com/playlist?list=PLgoU4Pgp_MNgvHWhIfp7NLGrxXuLIQJv3" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+        <a href="https://open.spotify.com/show/7ikDmdK8Y1XODwhmMAkDoq?si=fda9ae6869cb4ac3" target="_blank" rel="noopener" aria-label="Spotify"><svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a>
+      </div>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="container">
+    <span class="section-label" style="background:rgba(255,255,255,.15);color:#fff;margin-bottom:.75rem">Album fotografico</span>
+    <h1>Galleria</h1>
+    <p>Momenti della vita della nostra comunità: eventi, raduni, serate di lode ed evangelizzazione dal 2003 al 2019.</p>
+  </div>
+</div>
+
+<section id="album-indice">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label fade-up">16 album · 190 foto</span>
+      <h2 class="fade-up">I nostri album</h2>
+      <p class="fade-up">Scegli un album per vedere tutte le foto. Tocca una foto per aprirla a schermo intero.</p>
+    </div>
+    <div class="album-grid">
+      <a class="album-card fade-up" href="#album-2019-lasciate-che-i-bambini-vengano-a-me">
+        <div class="album-cover"><img src="/galleria/2019-lasciate-che-i-bambini-vengano-a-me/thumbs/01.jpg" alt="Lasciate che i bambini vengano a me" loading="lazy" width="520" height="390" /><span class="album-count">12 foto</span></div>
+        <div class="album-card-body"><h3>Lasciate che i bambini vengano a me</h3><p>29 giugno 2019</p></div>
+      </a>
+      <a class="album-card fade-up" href="#album-2017-il-dono-di-dio">
+        <div class="album-cover"><img src="/galleria/2017-il-dono-di-dio/thumbs/01.jpg" alt="Il dono di Dio" loading="lazy" width="520" height="390" /><span class="album-count">25 foto</span></div>
+        <div class="album-card-body"><h3>Il dono di Dio</h3><p>8 aprile 2017</p></div>
+      </a>
+      <a class="album-card fade-up" href="#album-2014-ii-convegno-imprenditori-cristiani-a-d-i">
+        <div class="album-cover"><img src="/galleria/2014-ii-convegno-imprenditori-cristiani-a-d-i/thumbs/01.jpg" alt="II Convegno Imprenditori Cristiani A.D.I." loading="lazy" width="520" height="390" /><span class="album-count">8 foto</span></div>
+        <div class="album-card-body"><h3>II Convegno Imprenditori Cristiani A.D.I.</h3><p>6-8 dicembre 2014 · Hotel San Paolo Palace</p></div>
+      </a>
+      <a class="album-card fade-up" href="#album-2014-palermo-ama-palermo">
+        <div class="album-cover"><img src="/galleria/2014-palermo-ama-palermo/thumbs/01.jpg" alt="Palermo ama Palermo" loading="lazy" width="520" height="390" /><span class="album-count">3 foto</span></div>
+        <div class="album-card-body"><h3>Palermo ama Palermo</h3><p>21-23 marzo 2014</p></div>
+      </a>
+      <a class="album-card fade-up" href="#album-2012-xxv-incontro-giovanile-interprovinciale">
+        <div class="album-cover"><img src="/galleria/2012-xxv-incontro-giovanile-interprovinciale/thumbs/01.jpg" alt="XXV Incontro giovanile interprovinciale" loading="lazy" width="520" height="390" /><span class="album-count">9 foto</span></div>
+        <div class="album-card-body"><h3>XXV Incontro giovanile interprovinciale</h3><p>24-26 dicembre 2012</p></div>
+      </a>
+      <a class="album-card fade-up" href="#album-2012-le-note-della-fede">
+        <div class="album-cover"><img src="/galleria/2012-le-note-della-fede/thumbs/01.jpg" alt="Le Note della Fede" loading="lazy" width="520" height="390" /><span class="album-count">7 foto</span></div>
+        <div class="album-card-body"><h3>Le Note della Fede</h3><p>20 marzo 2012 · Teatro Golden</p></div>
+      </a>
+      <a class="album-card fade-up" href="#album-2011-ruth">
+        <div class="album-cover"><img src="/galleria/2011-ruth/thumbs/01.jpg" alt="Ruth" loading="lazy" width="520" height="390" /><span class="album-count">20 foto</span></div>
+        <div class="album-card-body"><h3>Ruth</h3><p>31 dicembre 2011</p></div>
+      </a>
+      <a class="album-card fade-up" href="#album-2010-serata-di-lode-e-adorazione">
+        <div class="album-cover"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/01.jpg" alt="Serata di lode e adorazione" loading="lazy" width="520" height="390" /><span class="album-count">27 foto</span></div>
+        <div class="album-card-body"><h3>Serata di lode e adorazione</h3><p>31 dicembre 2010</p></div>
+      </a>
+      <a class="album-card fade-up" href="#album-2010-conclusione-della-scuola-di-cultura-biblica">
+        <div class="album-cover"><img src="/galleria/2010-conclusione-della-scuola-di-cultura-biblica/thumbs/01.jpg" alt="Conclusione della Scuola di Cultura Biblica" loading="lazy" width="520" height="390" /><span class="album-count">17 foto</span></div>
+        <div class="album-card-body"><h3>Conclusione della Scuola di Cultura Biblica</h3><p>Triennio 2007-2010 · Zona Sicilia Occidentale</p></div>
+      </a>
+      <a class="album-card fade-up" href="#album-2010-tenda-di-evangelizzazione">
+        <div class="album-cover"><img src="/galleria/2010-tenda-di-evangelizzazione/thumbs/01.jpg" alt="Tenda di Evangelizzazione" loading="lazy" width="520" height="390" /><span class="album-count">15 foto</span></div>
+        <div class="album-card-body"><h3>Tenda di Evangelizzazione</h3><p>22-28 maggio 2010</p></div>
+      </a>
+      <a class="album-card fade-up" href="#album-2009-la-scuola-di-cultura-biblica-a-palermo">
+        <div class="album-cover"><img src="/galleria/2009-la-scuola-di-cultura-biblica-a-palermo/thumbs/01.jpg" alt="La Scuola di Cultura Biblica a Palermo" loading="lazy" width="520" height="390" /><span class="album-count">9 foto</span></div>
+        <div class="album-card-body"><h3>La Scuola di Cultura Biblica a Palermo</h3><p>Anno scolastico 2008/2009</p></div>
+      </a>
+      <a class="album-card fade-up" href="#album-2007-centenario-del-movimento-pentecostale-italiano">
+        <div class="album-cover"><img src="/galleria/2007-centenario-del-movimento-pentecostale-italiano/thumbs/01.jpg" alt="Centenario del Movimento Pentecostale Italiano" loading="lazy" width="520" height="390" /><span class="album-count">10 foto</span></div>
+        <div class="album-card-body"><h3>Centenario del Movimento Pentecostale Italiano</h3><p>13 ottobre 2007</p></div>
+      </a>
+      <a class="album-card fade-up" href="#album-2006-raduno-pastorale-regionale-a-palermo">
+        <div class="album-cover"><img src="/galleria/2006-raduno-pastorale-regionale-a-palermo/thumbs/01.jpg" alt="Raduno Pastorale Regionale a Palermo" loading="lazy" width="520" height="390" /><span class="album-count">8 foto</span></div>
+        <div class="album-card-body"><h3>Raduno Pastorale Regionale a Palermo</h3><p>2006</p></div>
+      </a>
+      <a class="album-card fade-up" href="#album-2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani">
+        <div class="album-cover"><img src="/galleria/2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani/thumbs/01.jpg" alt="Raduno delle chiese A.D.I. di Palermo e Trapani" loading="lazy" width="520" height="390" /><span class="album-count">8 foto</span></div>
+        <div class="album-card-body"><h3>Raduno delle chiese A.D.I. di Palermo e Trapani</h3><p>27 novembre 2005</p></div>
+      </a>
+      <a class="album-card fade-up" href="#album-2003-il-coro-al-raduno-di-acireale">
+        <div class="album-cover"><img src="/galleria/2003-il-coro-al-raduno-di-acireale/thumbs/01.jpg" alt="Il Coro al Raduno di Acireale" loading="lazy" width="520" height="390" /><span class="album-count">4 foto</span></div>
+        <div class="album-card-body"><h3>Il Coro al Raduno di Acireale</h3><p>2003</p></div>
+      </a>
+      <a class="album-card fade-up" href="#album-2003-culto-intercomunitario">
+        <div class="album-cover"><img src="/galleria/2003-culto-intercomunitario/thumbs/01.jpg" alt="Culto intercomunitario" loading="lazy" width="520" height="390" /><span class="album-count">8 foto</span></div>
+        <div class="album-card-body"><h3>Culto intercomunitario</h3><p>9 febbraio 2003</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="albums-wrap">
+  <div class="container">
+    <div class="album-section" id="album-2019-lasciate-che-i-bambini-vengano-a-me">
+      <div class="album-section-head">
+        <div><h3>Lasciate che i bambini vengano a me</h3><p>29 giugno 2019 · 12 foto</p></div>
+        <a href="#album-indice" class="album-back">Tutti gli album ↑</a>
+      </div>
+      <div class="photo-grid">
+        <button class="photo-thumb" data-album="album-2019-lasciate-che-i-bambini-vengano-a-me" data-index="0" aria-label="Apri foto 1 di 12: Lasciate che i bambini vengano a me"><img src="/galleria/2019-lasciate-che-i-bambini-vengano-a-me/thumbs/01.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2019-lasciate-che-i-bambini-vengano-a-me" data-index="1" aria-label="Apri foto 2 di 12: Lasciate che i bambini vengano a me"><img src="/galleria/2019-lasciate-che-i-bambini-vengano-a-me/thumbs/02.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2019-lasciate-che-i-bambini-vengano-a-me" data-index="2" aria-label="Apri foto 3 di 12: Lasciate che i bambini vengano a me"><img src="/galleria/2019-lasciate-che-i-bambini-vengano-a-me/thumbs/03.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2019-lasciate-che-i-bambini-vengano-a-me" data-index="3" aria-label="Apri foto 4 di 12: Lasciate che i bambini vengano a me"><img src="/galleria/2019-lasciate-che-i-bambini-vengano-a-me/thumbs/04.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2019-lasciate-che-i-bambini-vengano-a-me" data-index="4" aria-label="Apri foto 5 di 12: Lasciate che i bambini vengano a me"><img src="/galleria/2019-lasciate-che-i-bambini-vengano-a-me/thumbs/05.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2019-lasciate-che-i-bambini-vengano-a-me" data-index="5" aria-label="Apri foto 6 di 12: Lasciate che i bambini vengano a me"><img src="/galleria/2019-lasciate-che-i-bambini-vengano-a-me/thumbs/06.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2019-lasciate-che-i-bambini-vengano-a-me" data-index="6" aria-label="Apri foto 7 di 12: Lasciate che i bambini vengano a me"><img src="/galleria/2019-lasciate-che-i-bambini-vengano-a-me/thumbs/07.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2019-lasciate-che-i-bambini-vengano-a-me" data-index="7" aria-label="Apri foto 8 di 12: Lasciate che i bambini vengano a me"><img src="/galleria/2019-lasciate-che-i-bambini-vengano-a-me/thumbs/08.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2019-lasciate-che-i-bambini-vengano-a-me" data-index="8" aria-label="Apri foto 9 di 12: Lasciate che i bambini vengano a me"><img src="/galleria/2019-lasciate-che-i-bambini-vengano-a-me/thumbs/09.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2019-lasciate-che-i-bambini-vengano-a-me" data-index="9" aria-label="Apri foto 10 di 12: Lasciate che i bambini vengano a me"><img src="/galleria/2019-lasciate-che-i-bambini-vengano-a-me/thumbs/10.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2019-lasciate-che-i-bambini-vengano-a-me" data-index="10" aria-label="Apri foto 11 di 12: Lasciate che i bambini vengano a me"><img src="/galleria/2019-lasciate-che-i-bambini-vengano-a-me/thumbs/11.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2019-lasciate-che-i-bambini-vengano-a-me" data-index="11" aria-label="Apri foto 12 di 12: Lasciate che i bambini vengano a me"><img src="/galleria/2019-lasciate-che-i-bambini-vengano-a-me/thumbs/12.jpg" alt="" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="album-section" id="album-2017-il-dono-di-dio">
+      <div class="album-section-head">
+        <div><h3>Il dono di Dio</h3><p>8 aprile 2017 · 25 foto</p></div>
+        <a href="#album-indice" class="album-back">Tutti gli album ↑</a>
+      </div>
+      <div class="photo-grid">
+        <button class="photo-thumb" data-album="album-2017-il-dono-di-dio" data-index="0" aria-label="Apri foto 1 di 25: Il dono di Dio"><img src="/galleria/2017-il-dono-di-dio/thumbs/01.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2017-il-dono-di-dio" data-index="1" aria-label="Apri foto 2 di 25: Il dono di Dio"><img src="/galleria/2017-il-dono-di-dio/thumbs/02.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2017-il-dono-di-dio" data-index="2" aria-label="Apri foto 3 di 25: Il dono di Dio"><img src="/galleria/2017-il-dono-di-dio/thumbs/03.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2017-il-dono-di-dio" data-index="3" aria-label="Apri foto 4 di 25: Il dono di Dio"><img src="/galleria/2017-il-dono-di-dio/thumbs/04.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2017-il-dono-di-dio" data-index="4" aria-label="Apri foto 5 di 25: Il dono di Dio"><img src="/galleria/2017-il-dono-di-dio/thumbs/05.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2017-il-dono-di-dio" data-index="5" aria-label="Apri foto 6 di 25: Il dono di Dio"><img src="/galleria/2017-il-dono-di-dio/thumbs/06.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2017-il-dono-di-dio" data-index="6" aria-label="Apri foto 7 di 25: Il dono di Dio"><img src="/galleria/2017-il-dono-di-dio/thumbs/07.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2017-il-dono-di-dio" data-index="7" aria-label="Apri foto 8 di 25: Il dono di Dio"><img src="/galleria/2017-il-dono-di-dio/thumbs/08.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2017-il-dono-di-dio" data-index="8" aria-label="Apri foto 9 di 25: Il dono di Dio"><img src="/galleria/2017-il-dono-di-dio/thumbs/09.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2017-il-dono-di-dio" data-index="9" aria-label="Apri foto 10 di 25: Il dono di Dio"><img src="/galleria/2017-il-dono-di-dio/thumbs/10.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2017-il-dono-di-dio" data-index="10" aria-label="Apri foto 11 di 25: Il dono di Dio"><img src="/galleria/2017-il-dono-di-dio/thumbs/11.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2017-il-dono-di-dio" data-index="11" aria-label="Apri foto 12 di 25: Il dono di Dio"><img src="/galleria/2017-il-dono-di-dio/thumbs/12.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2017-il-dono-di-dio" data-index="12" aria-label="Apri foto 13 di 25: Il dono di Dio"><img src="/galleria/2017-il-dono-di-dio/thumbs/13.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2017-il-dono-di-dio" data-index="13" aria-label="Apri foto 14 di 25: Il dono di Dio"><img src="/galleria/2017-il-dono-di-dio/thumbs/14.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2017-il-dono-di-dio" data-index="14" aria-label="Apri foto 15 di 25: Il dono di Dio"><img src="/galleria/2017-il-dono-di-dio/thumbs/15.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2017-il-dono-di-dio" data-index="15" aria-label="Apri foto 16 di 25: Il dono di Dio"><img src="/galleria/2017-il-dono-di-dio/thumbs/16.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2017-il-dono-di-dio" data-index="16" aria-label="Apri foto 17 di 25: Il dono di Dio"><img src="/galleria/2017-il-dono-di-dio/thumbs/17.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2017-il-dono-di-dio" data-index="17" aria-label="Apri foto 18 di 25: Il dono di Dio"><img src="/galleria/2017-il-dono-di-dio/thumbs/18.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2017-il-dono-di-dio" data-index="18" aria-label="Apri foto 19 di 25: Il dono di Dio"><img src="/galleria/2017-il-dono-di-dio/thumbs/19.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2017-il-dono-di-dio" data-index="19" aria-label="Apri foto 20 di 25: Il dono di Dio"><img src="/galleria/2017-il-dono-di-dio/thumbs/20.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2017-il-dono-di-dio" data-index="20" aria-label="Apri foto 21 di 25: Il dono di Dio"><img src="/galleria/2017-il-dono-di-dio/thumbs/21.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2017-il-dono-di-dio" data-index="21" aria-label="Apri foto 22 di 25: Il dono di Dio"><img src="/galleria/2017-il-dono-di-dio/thumbs/22.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2017-il-dono-di-dio" data-index="22" aria-label="Apri foto 23 di 25: Il dono di Dio"><img src="/galleria/2017-il-dono-di-dio/thumbs/23.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2017-il-dono-di-dio" data-index="23" aria-label="Apri foto 24 di 25: Il dono di Dio"><img src="/galleria/2017-il-dono-di-dio/thumbs/24.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2017-il-dono-di-dio" data-index="24" aria-label="Apri foto 25 di 25: Il dono di Dio"><img src="/galleria/2017-il-dono-di-dio/thumbs/25.jpg" alt="" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="album-section" id="album-2014-ii-convegno-imprenditori-cristiani-a-d-i">
+      <div class="album-section-head">
+        <div><h3>II Convegno Imprenditori Cristiani A.D.I.</h3><p>6-8 dicembre 2014 · Hotel San Paolo Palace · 8 foto</p></div>
+        <a href="#album-indice" class="album-back">Tutti gli album ↑</a>
+      </div>
+      <div class="photo-grid">
+        <button class="photo-thumb" data-album="album-2014-ii-convegno-imprenditori-cristiani-a-d-i" data-index="0" aria-label="Apri foto 1 di 8: II Convegno Imprenditori Cristiani A.D.I."><img src="/galleria/2014-ii-convegno-imprenditori-cristiani-a-d-i/thumbs/01.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2014-ii-convegno-imprenditori-cristiani-a-d-i" data-index="1" aria-label="Apri foto 2 di 8: II Convegno Imprenditori Cristiani A.D.I."><img src="/galleria/2014-ii-convegno-imprenditori-cristiani-a-d-i/thumbs/02.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2014-ii-convegno-imprenditori-cristiani-a-d-i" data-index="2" aria-label="Apri foto 3 di 8: II Convegno Imprenditori Cristiani A.D.I."><img src="/galleria/2014-ii-convegno-imprenditori-cristiani-a-d-i/thumbs/03.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2014-ii-convegno-imprenditori-cristiani-a-d-i" data-index="3" aria-label="Apri foto 4 di 8: II Convegno Imprenditori Cristiani A.D.I."><img src="/galleria/2014-ii-convegno-imprenditori-cristiani-a-d-i/thumbs/04.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2014-ii-convegno-imprenditori-cristiani-a-d-i" data-index="4" aria-label="Apri foto 5 di 8: II Convegno Imprenditori Cristiani A.D.I."><img src="/galleria/2014-ii-convegno-imprenditori-cristiani-a-d-i/thumbs/05.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2014-ii-convegno-imprenditori-cristiani-a-d-i" data-index="5" aria-label="Apri foto 6 di 8: II Convegno Imprenditori Cristiani A.D.I."><img src="/galleria/2014-ii-convegno-imprenditori-cristiani-a-d-i/thumbs/06.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2014-ii-convegno-imprenditori-cristiani-a-d-i" data-index="6" aria-label="Apri foto 7 di 8: II Convegno Imprenditori Cristiani A.D.I."><img src="/galleria/2014-ii-convegno-imprenditori-cristiani-a-d-i/thumbs/07.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2014-ii-convegno-imprenditori-cristiani-a-d-i" data-index="7" aria-label="Apri foto 8 di 8: II Convegno Imprenditori Cristiani A.D.I."><img src="/galleria/2014-ii-convegno-imprenditori-cristiani-a-d-i/thumbs/08.jpg" alt="" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="album-section" id="album-2014-palermo-ama-palermo">
+      <div class="album-section-head">
+        <div><h3>Palermo ama Palermo</h3><p>21-23 marzo 2014 · 3 foto</p></div>
+        <a href="#album-indice" class="album-back">Tutti gli album ↑</a>
+      </div>
+      <div class="photo-grid">
+        <button class="photo-thumb" data-album="album-2014-palermo-ama-palermo" data-index="0" aria-label="Apri foto 1 di 3: Palermo ama Palermo"><img src="/galleria/2014-palermo-ama-palermo/thumbs/01.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2014-palermo-ama-palermo" data-index="1" aria-label="Apri foto 2 di 3: Palermo ama Palermo"><img src="/galleria/2014-palermo-ama-palermo/thumbs/02.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2014-palermo-ama-palermo" data-index="2" aria-label="Apri foto 3 di 3: Palermo ama Palermo"><img src="/galleria/2014-palermo-ama-palermo/thumbs/03.jpg" alt="" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="album-section" id="album-2012-xxv-incontro-giovanile-interprovinciale">
+      <div class="album-section-head">
+        <div><h3>XXV Incontro giovanile interprovinciale</h3><p>24-26 dicembre 2012 · 9 foto</p></div>
+        <a href="#album-indice" class="album-back">Tutti gli album ↑</a>
+      </div>
+      <div class="photo-grid">
+        <button class="photo-thumb" data-album="album-2012-xxv-incontro-giovanile-interprovinciale" data-index="0" aria-label="Apri foto 1 di 9: XXV Incontro giovanile interprovinciale"><img src="/galleria/2012-xxv-incontro-giovanile-interprovinciale/thumbs/01.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2012-xxv-incontro-giovanile-interprovinciale" data-index="1" aria-label="Apri foto 2 di 9: XXV Incontro giovanile interprovinciale"><img src="/galleria/2012-xxv-incontro-giovanile-interprovinciale/thumbs/02.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2012-xxv-incontro-giovanile-interprovinciale" data-index="2" aria-label="Apri foto 3 di 9: XXV Incontro giovanile interprovinciale"><img src="/galleria/2012-xxv-incontro-giovanile-interprovinciale/thumbs/03.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2012-xxv-incontro-giovanile-interprovinciale" data-index="3" aria-label="Apri foto 4 di 9: XXV Incontro giovanile interprovinciale"><img src="/galleria/2012-xxv-incontro-giovanile-interprovinciale/thumbs/04.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2012-xxv-incontro-giovanile-interprovinciale" data-index="4" aria-label="Apri foto 5 di 9: XXV Incontro giovanile interprovinciale"><img src="/galleria/2012-xxv-incontro-giovanile-interprovinciale/thumbs/05.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2012-xxv-incontro-giovanile-interprovinciale" data-index="5" aria-label="Apri foto 6 di 9: XXV Incontro giovanile interprovinciale"><img src="/galleria/2012-xxv-incontro-giovanile-interprovinciale/thumbs/06.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2012-xxv-incontro-giovanile-interprovinciale" data-index="6" aria-label="Apri foto 7 di 9: XXV Incontro giovanile interprovinciale"><img src="/galleria/2012-xxv-incontro-giovanile-interprovinciale/thumbs/07.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2012-xxv-incontro-giovanile-interprovinciale" data-index="7" aria-label="Apri foto 8 di 9: XXV Incontro giovanile interprovinciale"><img src="/galleria/2012-xxv-incontro-giovanile-interprovinciale/thumbs/08.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2012-xxv-incontro-giovanile-interprovinciale" data-index="8" aria-label="Apri foto 9 di 9: XXV Incontro giovanile interprovinciale"><img src="/galleria/2012-xxv-incontro-giovanile-interprovinciale/thumbs/09.jpg" alt="" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="album-section" id="album-2012-le-note-della-fede">
+      <div class="album-section-head">
+        <div><h3>Le Note della Fede</h3><p>20 marzo 2012 · Teatro Golden · 7 foto</p></div>
+        <a href="#album-indice" class="album-back">Tutti gli album ↑</a>
+      </div>
+      <div class="photo-grid">
+        <button class="photo-thumb" data-album="album-2012-le-note-della-fede" data-index="0" aria-label="Apri foto 1 di 7: Le Note della Fede"><img src="/galleria/2012-le-note-della-fede/thumbs/01.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2012-le-note-della-fede" data-index="1" aria-label="Apri foto 2 di 7: Le Note della Fede"><img src="/galleria/2012-le-note-della-fede/thumbs/02.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2012-le-note-della-fede" data-index="2" aria-label="Apri foto 3 di 7: Le Note della Fede"><img src="/galleria/2012-le-note-della-fede/thumbs/03.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2012-le-note-della-fede" data-index="3" aria-label="Apri foto 4 di 7: Le Note della Fede"><img src="/galleria/2012-le-note-della-fede/thumbs/04.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2012-le-note-della-fede" data-index="4" aria-label="Apri foto 5 di 7: Le Note della Fede"><img src="/galleria/2012-le-note-della-fede/thumbs/05.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2012-le-note-della-fede" data-index="5" aria-label="Apri foto 6 di 7: Le Note della Fede"><img src="/galleria/2012-le-note-della-fede/thumbs/06.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2012-le-note-della-fede" data-index="6" aria-label="Apri foto 7 di 7: Le Note della Fede"><img src="/galleria/2012-le-note-della-fede/thumbs/07.jpg" alt="" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="album-section" id="album-2011-ruth">
+      <div class="album-section-head">
+        <div><h3>Ruth</h3><p>31 dicembre 2011 · 20 foto</p></div>
+        <a href="#album-indice" class="album-back">Tutti gli album ↑</a>
+      </div>
+      <div class="photo-grid">
+        <button class="photo-thumb" data-album="album-2011-ruth" data-index="0" aria-label="Apri foto 1 di 20: Ruth"><img src="/galleria/2011-ruth/thumbs/01.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2011-ruth" data-index="1" aria-label="Apri foto 2 di 20: Ruth"><img src="/galleria/2011-ruth/thumbs/02.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2011-ruth" data-index="2" aria-label="Apri foto 3 di 20: Ruth"><img src="/galleria/2011-ruth/thumbs/03.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2011-ruth" data-index="3" aria-label="Apri foto 4 di 20: Ruth"><img src="/galleria/2011-ruth/thumbs/04.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2011-ruth" data-index="4" aria-label="Apri foto 5 di 20: Ruth"><img src="/galleria/2011-ruth/thumbs/05.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2011-ruth" data-index="5" aria-label="Apri foto 6 di 20: Ruth"><img src="/galleria/2011-ruth/thumbs/06.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2011-ruth" data-index="6" aria-label="Apri foto 7 di 20: Ruth"><img src="/galleria/2011-ruth/thumbs/07.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2011-ruth" data-index="7" aria-label="Apri foto 8 di 20: Ruth"><img src="/galleria/2011-ruth/thumbs/08.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2011-ruth" data-index="8" aria-label="Apri foto 9 di 20: Ruth"><img src="/galleria/2011-ruth/thumbs/09.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2011-ruth" data-index="9" aria-label="Apri foto 10 di 20: Ruth"><img src="/galleria/2011-ruth/thumbs/10.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2011-ruth" data-index="10" aria-label="Apri foto 11 di 20: Ruth"><img src="/galleria/2011-ruth/thumbs/11.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2011-ruth" data-index="11" aria-label="Apri foto 12 di 20: Ruth"><img src="/galleria/2011-ruth/thumbs/12.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2011-ruth" data-index="12" aria-label="Apri foto 13 di 20: Ruth"><img src="/galleria/2011-ruth/thumbs/13.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2011-ruth" data-index="13" aria-label="Apri foto 14 di 20: Ruth"><img src="/galleria/2011-ruth/thumbs/14.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2011-ruth" data-index="14" aria-label="Apri foto 15 di 20: Ruth"><img src="/galleria/2011-ruth/thumbs/15.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2011-ruth" data-index="15" aria-label="Apri foto 16 di 20: Ruth"><img src="/galleria/2011-ruth/thumbs/16.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2011-ruth" data-index="16" aria-label="Apri foto 17 di 20: Ruth"><img src="/galleria/2011-ruth/thumbs/17.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2011-ruth" data-index="17" aria-label="Apri foto 18 di 20: Ruth"><img src="/galleria/2011-ruth/thumbs/18.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2011-ruth" data-index="18" aria-label="Apri foto 19 di 20: Ruth"><img src="/galleria/2011-ruth/thumbs/19.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2011-ruth" data-index="19" aria-label="Apri foto 20 di 20: Ruth"><img src="/galleria/2011-ruth/thumbs/20.jpg" alt="" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="album-section" id="album-2010-serata-di-lode-e-adorazione">
+      <div class="album-section-head">
+        <div><h3>Serata di lode e adorazione</h3><p>31 dicembre 2010 · 27 foto</p></div>
+        <a href="#album-indice" class="album-back">Tutti gli album ↑</a>
+      </div>
+      <div class="photo-grid">
+        <button class="photo-thumb" data-album="album-2010-serata-di-lode-e-adorazione" data-index="0" aria-label="Apri foto 1 di 27: Serata di lode e adorazione"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/01.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-serata-di-lode-e-adorazione" data-index="1" aria-label="Apri foto 2 di 27: Serata di lode e adorazione"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/02.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-serata-di-lode-e-adorazione" data-index="2" aria-label="Apri foto 3 di 27: Serata di lode e adorazione"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/03.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-serata-di-lode-e-adorazione" data-index="3" aria-label="Apri foto 4 di 27: Serata di lode e adorazione"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/04.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-serata-di-lode-e-adorazione" data-index="4" aria-label="Apri foto 5 di 27: Serata di lode e adorazione"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/05.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-serata-di-lode-e-adorazione" data-index="5" aria-label="Apri foto 6 di 27: Serata di lode e adorazione"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/06.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-serata-di-lode-e-adorazione" data-index="6" aria-label="Apri foto 7 di 27: Serata di lode e adorazione"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/07.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-serata-di-lode-e-adorazione" data-index="7" aria-label="Apri foto 8 di 27: Serata di lode e adorazione"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/08.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-serata-di-lode-e-adorazione" data-index="8" aria-label="Apri foto 9 di 27: Serata di lode e adorazione"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/09.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-serata-di-lode-e-adorazione" data-index="9" aria-label="Apri foto 10 di 27: Serata di lode e adorazione"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/10.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-serata-di-lode-e-adorazione" data-index="10" aria-label="Apri foto 11 di 27: Serata di lode e adorazione"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/11.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-serata-di-lode-e-adorazione" data-index="11" aria-label="Apri foto 12 di 27: Serata di lode e adorazione"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/12.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-serata-di-lode-e-adorazione" data-index="12" aria-label="Apri foto 13 di 27: Serata di lode e adorazione"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/13.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-serata-di-lode-e-adorazione" data-index="13" aria-label="Apri foto 14 di 27: Serata di lode e adorazione"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/14.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-serata-di-lode-e-adorazione" data-index="14" aria-label="Apri foto 15 di 27: Serata di lode e adorazione"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/15.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-serata-di-lode-e-adorazione" data-index="15" aria-label="Apri foto 16 di 27: Serata di lode e adorazione"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/16.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-serata-di-lode-e-adorazione" data-index="16" aria-label="Apri foto 17 di 27: Serata di lode e adorazione"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/17.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-serata-di-lode-e-adorazione" data-index="17" aria-label="Apri foto 18 di 27: Serata di lode e adorazione"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/18.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-serata-di-lode-e-adorazione" data-index="18" aria-label="Apri foto 19 di 27: Serata di lode e adorazione"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/19.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-serata-di-lode-e-adorazione" data-index="19" aria-label="Apri foto 20 di 27: Serata di lode e adorazione"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/20.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-serata-di-lode-e-adorazione" data-index="20" aria-label="Apri foto 21 di 27: Serata di lode e adorazione"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/21.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-serata-di-lode-e-adorazione" data-index="21" aria-label="Apri foto 22 di 27: Serata di lode e adorazione"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/22.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-serata-di-lode-e-adorazione" data-index="22" aria-label="Apri foto 23 di 27: Serata di lode e adorazione"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/23.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-serata-di-lode-e-adorazione" data-index="23" aria-label="Apri foto 24 di 27: Serata di lode e adorazione"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/24.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-serata-di-lode-e-adorazione" data-index="24" aria-label="Apri foto 25 di 27: Serata di lode e adorazione"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/25.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-serata-di-lode-e-adorazione" data-index="25" aria-label="Apri foto 26 di 27: Serata di lode e adorazione"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/26.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-serata-di-lode-e-adorazione" data-index="26" aria-label="Apri foto 27 di 27: Serata di lode e adorazione"><img src="/galleria/2010-serata-di-lode-e-adorazione/thumbs/27.jpg" alt="" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="album-section" id="album-2010-conclusione-della-scuola-di-cultura-biblica">
+      <div class="album-section-head">
+        <div><h3>Conclusione della Scuola di Cultura Biblica</h3><p>Triennio 2007-2010 · Zona Sicilia Occidentale · 17 foto</p></div>
+        <a href="#album-indice" class="album-back">Tutti gli album ↑</a>
+      </div>
+      <div class="photo-grid">
+        <button class="photo-thumb" data-album="album-2010-conclusione-della-scuola-di-cultura-biblica" data-index="0" aria-label="Apri foto 1 di 17: Conclusione della Scuola di Cultura Biblica"><img src="/galleria/2010-conclusione-della-scuola-di-cultura-biblica/thumbs/01.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-conclusione-della-scuola-di-cultura-biblica" data-index="1" aria-label="Apri foto 2 di 17: Conclusione della Scuola di Cultura Biblica"><img src="/galleria/2010-conclusione-della-scuola-di-cultura-biblica/thumbs/02.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-conclusione-della-scuola-di-cultura-biblica" data-index="2" aria-label="Apri foto 3 di 17: Conclusione della Scuola di Cultura Biblica"><img src="/galleria/2010-conclusione-della-scuola-di-cultura-biblica/thumbs/03.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-conclusione-della-scuola-di-cultura-biblica" data-index="3" aria-label="Apri foto 4 di 17: Conclusione della Scuola di Cultura Biblica"><img src="/galleria/2010-conclusione-della-scuola-di-cultura-biblica/thumbs/04.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-conclusione-della-scuola-di-cultura-biblica" data-index="4" aria-label="Apri foto 5 di 17: Conclusione della Scuola di Cultura Biblica"><img src="/galleria/2010-conclusione-della-scuola-di-cultura-biblica/thumbs/05.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-conclusione-della-scuola-di-cultura-biblica" data-index="5" aria-label="Apri foto 6 di 17: Conclusione della Scuola di Cultura Biblica"><img src="/galleria/2010-conclusione-della-scuola-di-cultura-biblica/thumbs/06.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-conclusione-della-scuola-di-cultura-biblica" data-index="6" aria-label="Apri foto 7 di 17: Conclusione della Scuola di Cultura Biblica"><img src="/galleria/2010-conclusione-della-scuola-di-cultura-biblica/thumbs/07.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-conclusione-della-scuola-di-cultura-biblica" data-index="7" aria-label="Apri foto 8 di 17: Conclusione della Scuola di Cultura Biblica"><img src="/galleria/2010-conclusione-della-scuola-di-cultura-biblica/thumbs/08.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-conclusione-della-scuola-di-cultura-biblica" data-index="8" aria-label="Apri foto 9 di 17: Conclusione della Scuola di Cultura Biblica"><img src="/galleria/2010-conclusione-della-scuola-di-cultura-biblica/thumbs/09.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-conclusione-della-scuola-di-cultura-biblica" data-index="9" aria-label="Apri foto 10 di 17: Conclusione della Scuola di Cultura Biblica"><img src="/galleria/2010-conclusione-della-scuola-di-cultura-biblica/thumbs/10.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-conclusione-della-scuola-di-cultura-biblica" data-index="10" aria-label="Apri foto 11 di 17: Conclusione della Scuola di Cultura Biblica"><img src="/galleria/2010-conclusione-della-scuola-di-cultura-biblica/thumbs/11.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-conclusione-della-scuola-di-cultura-biblica" data-index="11" aria-label="Apri foto 12 di 17: Conclusione della Scuola di Cultura Biblica"><img src="/galleria/2010-conclusione-della-scuola-di-cultura-biblica/thumbs/12.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-conclusione-della-scuola-di-cultura-biblica" data-index="12" aria-label="Apri foto 13 di 17: Conclusione della Scuola di Cultura Biblica"><img src="/galleria/2010-conclusione-della-scuola-di-cultura-biblica/thumbs/13.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-conclusione-della-scuola-di-cultura-biblica" data-index="13" aria-label="Apri foto 14 di 17: Conclusione della Scuola di Cultura Biblica"><img src="/galleria/2010-conclusione-della-scuola-di-cultura-biblica/thumbs/14.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-conclusione-della-scuola-di-cultura-biblica" data-index="14" aria-label="Apri foto 15 di 17: Conclusione della Scuola di Cultura Biblica"><img src="/galleria/2010-conclusione-della-scuola-di-cultura-biblica/thumbs/15.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-conclusione-della-scuola-di-cultura-biblica" data-index="15" aria-label="Apri foto 16 di 17: Conclusione della Scuola di Cultura Biblica"><img src="/galleria/2010-conclusione-della-scuola-di-cultura-biblica/thumbs/16.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-conclusione-della-scuola-di-cultura-biblica" data-index="16" aria-label="Apri foto 17 di 17: Conclusione della Scuola di Cultura Biblica"><img src="/galleria/2010-conclusione-della-scuola-di-cultura-biblica/thumbs/17.jpg" alt="" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="album-section" id="album-2010-tenda-di-evangelizzazione">
+      <div class="album-section-head">
+        <div><h3>Tenda di Evangelizzazione</h3><p>22-28 maggio 2010 · 15 foto</p></div>
+        <a href="#album-indice" class="album-back">Tutti gli album ↑</a>
+      </div>
+      <div class="photo-grid">
+        <button class="photo-thumb" data-album="album-2010-tenda-di-evangelizzazione" data-index="0" aria-label="Apri foto 1 di 15: Tenda di Evangelizzazione"><img src="/galleria/2010-tenda-di-evangelizzazione/thumbs/01.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-tenda-di-evangelizzazione" data-index="1" aria-label="Apri foto 2 di 15: Tenda di Evangelizzazione"><img src="/galleria/2010-tenda-di-evangelizzazione/thumbs/02.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-tenda-di-evangelizzazione" data-index="2" aria-label="Apri foto 3 di 15: Tenda di Evangelizzazione"><img src="/galleria/2010-tenda-di-evangelizzazione/thumbs/03.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-tenda-di-evangelizzazione" data-index="3" aria-label="Apri foto 4 di 15: Tenda di Evangelizzazione"><img src="/galleria/2010-tenda-di-evangelizzazione/thumbs/04.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-tenda-di-evangelizzazione" data-index="4" aria-label="Apri foto 5 di 15: Tenda di Evangelizzazione"><img src="/galleria/2010-tenda-di-evangelizzazione/thumbs/05.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-tenda-di-evangelizzazione" data-index="5" aria-label="Apri foto 6 di 15: Tenda di Evangelizzazione"><img src="/galleria/2010-tenda-di-evangelizzazione/thumbs/06.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-tenda-di-evangelizzazione" data-index="6" aria-label="Apri foto 7 di 15: Tenda di Evangelizzazione"><img src="/galleria/2010-tenda-di-evangelizzazione/thumbs/07.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-tenda-di-evangelizzazione" data-index="7" aria-label="Apri foto 8 di 15: Tenda di Evangelizzazione"><img src="/galleria/2010-tenda-di-evangelizzazione/thumbs/08.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-tenda-di-evangelizzazione" data-index="8" aria-label="Apri foto 9 di 15: Tenda di Evangelizzazione"><img src="/galleria/2010-tenda-di-evangelizzazione/thumbs/09.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-tenda-di-evangelizzazione" data-index="9" aria-label="Apri foto 10 di 15: Tenda di Evangelizzazione"><img src="/galleria/2010-tenda-di-evangelizzazione/thumbs/10.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-tenda-di-evangelizzazione" data-index="10" aria-label="Apri foto 11 di 15: Tenda di Evangelizzazione"><img src="/galleria/2010-tenda-di-evangelizzazione/thumbs/11.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-tenda-di-evangelizzazione" data-index="11" aria-label="Apri foto 12 di 15: Tenda di Evangelizzazione"><img src="/galleria/2010-tenda-di-evangelizzazione/thumbs/12.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-tenda-di-evangelizzazione" data-index="12" aria-label="Apri foto 13 di 15: Tenda di Evangelizzazione"><img src="/galleria/2010-tenda-di-evangelizzazione/thumbs/13.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-tenda-di-evangelizzazione" data-index="13" aria-label="Apri foto 14 di 15: Tenda di Evangelizzazione"><img src="/galleria/2010-tenda-di-evangelizzazione/thumbs/14.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2010-tenda-di-evangelizzazione" data-index="14" aria-label="Apri foto 15 di 15: Tenda di Evangelizzazione"><img src="/galleria/2010-tenda-di-evangelizzazione/thumbs/15.jpg" alt="" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="album-section" id="album-2009-la-scuola-di-cultura-biblica-a-palermo">
+      <div class="album-section-head">
+        <div><h3>La Scuola di Cultura Biblica a Palermo</h3><p>Anno scolastico 2008/2009 · 9 foto</p></div>
+        <a href="#album-indice" class="album-back">Tutti gli album ↑</a>
+      </div>
+      <div class="photo-grid">
+        <button class="photo-thumb" data-album="album-2009-la-scuola-di-cultura-biblica-a-palermo" data-index="0" aria-label="Apri foto 1 di 9: La Scuola di Cultura Biblica a Palermo"><img src="/galleria/2009-la-scuola-di-cultura-biblica-a-palermo/thumbs/01.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2009-la-scuola-di-cultura-biblica-a-palermo" data-index="1" aria-label="Apri foto 2 di 9: La Scuola di Cultura Biblica a Palermo"><img src="/galleria/2009-la-scuola-di-cultura-biblica-a-palermo/thumbs/02.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2009-la-scuola-di-cultura-biblica-a-palermo" data-index="2" aria-label="Apri foto 3 di 9: La Scuola di Cultura Biblica a Palermo"><img src="/galleria/2009-la-scuola-di-cultura-biblica-a-palermo/thumbs/03.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2009-la-scuola-di-cultura-biblica-a-palermo" data-index="3" aria-label="Apri foto 4 di 9: La Scuola di Cultura Biblica a Palermo"><img src="/galleria/2009-la-scuola-di-cultura-biblica-a-palermo/thumbs/04.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2009-la-scuola-di-cultura-biblica-a-palermo" data-index="4" aria-label="Apri foto 5 di 9: La Scuola di Cultura Biblica a Palermo"><img src="/galleria/2009-la-scuola-di-cultura-biblica-a-palermo/thumbs/05.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2009-la-scuola-di-cultura-biblica-a-palermo" data-index="5" aria-label="Apri foto 6 di 9: La Scuola di Cultura Biblica a Palermo"><img src="/galleria/2009-la-scuola-di-cultura-biblica-a-palermo/thumbs/06.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2009-la-scuola-di-cultura-biblica-a-palermo" data-index="6" aria-label="Apri foto 7 di 9: La Scuola di Cultura Biblica a Palermo"><img src="/galleria/2009-la-scuola-di-cultura-biblica-a-palermo/thumbs/07.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2009-la-scuola-di-cultura-biblica-a-palermo" data-index="7" aria-label="Apri foto 8 di 9: La Scuola di Cultura Biblica a Palermo"><img src="/galleria/2009-la-scuola-di-cultura-biblica-a-palermo/thumbs/08.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2009-la-scuola-di-cultura-biblica-a-palermo" data-index="8" aria-label="Apri foto 9 di 9: La Scuola di Cultura Biblica a Palermo"><img src="/galleria/2009-la-scuola-di-cultura-biblica-a-palermo/thumbs/09.jpg" alt="" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="album-section" id="album-2007-centenario-del-movimento-pentecostale-italiano">
+      <div class="album-section-head">
+        <div><h3>Centenario del Movimento Pentecostale Italiano</h3><p>13 ottobre 2007 · 10 foto</p></div>
+        <a href="#album-indice" class="album-back">Tutti gli album ↑</a>
+      </div>
+      <div class="photo-grid">
+        <button class="photo-thumb" data-album="album-2007-centenario-del-movimento-pentecostale-italiano" data-index="0" aria-label="Apri foto 1 di 10: Centenario del Movimento Pentecostale Italiano"><img src="/galleria/2007-centenario-del-movimento-pentecostale-italiano/thumbs/01.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2007-centenario-del-movimento-pentecostale-italiano" data-index="1" aria-label="Apri foto 2 di 10: Centenario del Movimento Pentecostale Italiano"><img src="/galleria/2007-centenario-del-movimento-pentecostale-italiano/thumbs/02.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2007-centenario-del-movimento-pentecostale-italiano" data-index="2" aria-label="Apri foto 3 di 10: Centenario del Movimento Pentecostale Italiano"><img src="/galleria/2007-centenario-del-movimento-pentecostale-italiano/thumbs/03.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2007-centenario-del-movimento-pentecostale-italiano" data-index="3" aria-label="Apri foto 4 di 10: Centenario del Movimento Pentecostale Italiano"><img src="/galleria/2007-centenario-del-movimento-pentecostale-italiano/thumbs/04.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2007-centenario-del-movimento-pentecostale-italiano" data-index="4" aria-label="Apri foto 5 di 10: Centenario del Movimento Pentecostale Italiano"><img src="/galleria/2007-centenario-del-movimento-pentecostale-italiano/thumbs/05.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2007-centenario-del-movimento-pentecostale-italiano" data-index="5" aria-label="Apri foto 6 di 10: Centenario del Movimento Pentecostale Italiano"><img src="/galleria/2007-centenario-del-movimento-pentecostale-italiano/thumbs/06.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2007-centenario-del-movimento-pentecostale-italiano" data-index="6" aria-label="Apri foto 7 di 10: Centenario del Movimento Pentecostale Italiano"><img src="/galleria/2007-centenario-del-movimento-pentecostale-italiano/thumbs/07.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2007-centenario-del-movimento-pentecostale-italiano" data-index="7" aria-label="Apri foto 8 di 10: Centenario del Movimento Pentecostale Italiano"><img src="/galleria/2007-centenario-del-movimento-pentecostale-italiano/thumbs/08.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2007-centenario-del-movimento-pentecostale-italiano" data-index="8" aria-label="Apri foto 9 di 10: Centenario del Movimento Pentecostale Italiano"><img src="/galleria/2007-centenario-del-movimento-pentecostale-italiano/thumbs/09.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2007-centenario-del-movimento-pentecostale-italiano" data-index="9" aria-label="Apri foto 10 di 10: Centenario del Movimento Pentecostale Italiano"><img src="/galleria/2007-centenario-del-movimento-pentecostale-italiano/thumbs/10.jpg" alt="" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="album-section" id="album-2006-raduno-pastorale-regionale-a-palermo">
+      <div class="album-section-head">
+        <div><h3>Raduno Pastorale Regionale a Palermo</h3><p>2006 · 8 foto</p></div>
+        <a href="#album-indice" class="album-back">Tutti gli album ↑</a>
+      </div>
+      <div class="photo-grid">
+        <button class="photo-thumb" data-album="album-2006-raduno-pastorale-regionale-a-palermo" data-index="0" aria-label="Apri foto 1 di 8: Raduno Pastorale Regionale a Palermo"><img src="/galleria/2006-raduno-pastorale-regionale-a-palermo/thumbs/01.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2006-raduno-pastorale-regionale-a-palermo" data-index="1" aria-label="Apri foto 2 di 8: Raduno Pastorale Regionale a Palermo"><img src="/galleria/2006-raduno-pastorale-regionale-a-palermo/thumbs/02.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2006-raduno-pastorale-regionale-a-palermo" data-index="2" aria-label="Apri foto 3 di 8: Raduno Pastorale Regionale a Palermo"><img src="/galleria/2006-raduno-pastorale-regionale-a-palermo/thumbs/03.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2006-raduno-pastorale-regionale-a-palermo" data-index="3" aria-label="Apri foto 4 di 8: Raduno Pastorale Regionale a Palermo"><img src="/galleria/2006-raduno-pastorale-regionale-a-palermo/thumbs/04.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2006-raduno-pastorale-regionale-a-palermo" data-index="4" aria-label="Apri foto 5 di 8: Raduno Pastorale Regionale a Palermo"><img src="/galleria/2006-raduno-pastorale-regionale-a-palermo/thumbs/05.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2006-raduno-pastorale-regionale-a-palermo" data-index="5" aria-label="Apri foto 6 di 8: Raduno Pastorale Regionale a Palermo"><img src="/galleria/2006-raduno-pastorale-regionale-a-palermo/thumbs/06.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2006-raduno-pastorale-regionale-a-palermo" data-index="6" aria-label="Apri foto 7 di 8: Raduno Pastorale Regionale a Palermo"><img src="/galleria/2006-raduno-pastorale-regionale-a-palermo/thumbs/07.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2006-raduno-pastorale-regionale-a-palermo" data-index="7" aria-label="Apri foto 8 di 8: Raduno Pastorale Regionale a Palermo"><img src="/galleria/2006-raduno-pastorale-regionale-a-palermo/thumbs/08.jpg" alt="" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="album-section" id="album-2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani">
+      <div class="album-section-head">
+        <div><h3>Raduno delle chiese A.D.I. di Palermo e Trapani</h3><p>27 novembre 2005 · 8 foto</p></div>
+        <a href="#album-indice" class="album-back">Tutti gli album ↑</a>
+      </div>
+      <div class="photo-grid">
+        <button class="photo-thumb" data-album="album-2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani" data-index="0" aria-label="Apri foto 1 di 8: Raduno delle chiese A.D.I. di Palermo e Trapani"><img src="/galleria/2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani/thumbs/01.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani" data-index="1" aria-label="Apri foto 2 di 8: Raduno delle chiese A.D.I. di Palermo e Trapani"><img src="/galleria/2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani/thumbs/02.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani" data-index="2" aria-label="Apri foto 3 di 8: Raduno delle chiese A.D.I. di Palermo e Trapani"><img src="/galleria/2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani/thumbs/03.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani" data-index="3" aria-label="Apri foto 4 di 8: Raduno delle chiese A.D.I. di Palermo e Trapani"><img src="/galleria/2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani/thumbs/04.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani" data-index="4" aria-label="Apri foto 5 di 8: Raduno delle chiese A.D.I. di Palermo e Trapani"><img src="/galleria/2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani/thumbs/05.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani" data-index="5" aria-label="Apri foto 6 di 8: Raduno delle chiese A.D.I. di Palermo e Trapani"><img src="/galleria/2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani/thumbs/06.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani" data-index="6" aria-label="Apri foto 7 di 8: Raduno delle chiese A.D.I. di Palermo e Trapani"><img src="/galleria/2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani/thumbs/07.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani" data-index="7" aria-label="Apri foto 8 di 8: Raduno delle chiese A.D.I. di Palermo e Trapani"><img src="/galleria/2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani/thumbs/08.jpg" alt="" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="album-section" id="album-2003-il-coro-al-raduno-di-acireale">
+      <div class="album-section-head">
+        <div><h3>Il Coro al Raduno di Acireale</h3><p>2003 · 4 foto</p></div>
+        <a href="#album-indice" class="album-back">Tutti gli album ↑</a>
+      </div>
+      <div class="photo-grid">
+        <button class="photo-thumb" data-album="album-2003-il-coro-al-raduno-di-acireale" data-index="0" aria-label="Apri foto 1 di 4: Il Coro al Raduno di Acireale"><img src="/galleria/2003-il-coro-al-raduno-di-acireale/thumbs/01.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2003-il-coro-al-raduno-di-acireale" data-index="1" aria-label="Apri foto 2 di 4: Il Coro al Raduno di Acireale"><img src="/galleria/2003-il-coro-al-raduno-di-acireale/thumbs/02.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2003-il-coro-al-raduno-di-acireale" data-index="2" aria-label="Apri foto 3 di 4: Il Coro al Raduno di Acireale"><img src="/galleria/2003-il-coro-al-raduno-di-acireale/thumbs/03.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2003-il-coro-al-raduno-di-acireale" data-index="3" aria-label="Apri foto 4 di 4: Il Coro al Raduno di Acireale"><img src="/galleria/2003-il-coro-al-raduno-di-acireale/thumbs/04.jpg" alt="" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="album-section" id="album-2003-culto-intercomunitario">
+      <div class="album-section-head">
+        <div><h3>Culto intercomunitario</h3><p>9 febbraio 2003 · 8 foto</p></div>
+        <a href="#album-indice" class="album-back">Tutti gli album ↑</a>
+      </div>
+      <div class="photo-grid">
+        <button class="photo-thumb" data-album="album-2003-culto-intercomunitario" data-index="0" aria-label="Apri foto 1 di 8: Culto intercomunitario"><img src="/galleria/2003-culto-intercomunitario/thumbs/01.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2003-culto-intercomunitario" data-index="1" aria-label="Apri foto 2 di 8: Culto intercomunitario"><img src="/galleria/2003-culto-intercomunitario/thumbs/02.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2003-culto-intercomunitario" data-index="2" aria-label="Apri foto 3 di 8: Culto intercomunitario"><img src="/galleria/2003-culto-intercomunitario/thumbs/03.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2003-culto-intercomunitario" data-index="3" aria-label="Apri foto 4 di 8: Culto intercomunitario"><img src="/galleria/2003-culto-intercomunitario/thumbs/04.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2003-culto-intercomunitario" data-index="4" aria-label="Apri foto 5 di 8: Culto intercomunitario"><img src="/galleria/2003-culto-intercomunitario/thumbs/05.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2003-culto-intercomunitario" data-index="5" aria-label="Apri foto 6 di 8: Culto intercomunitario"><img src="/galleria/2003-culto-intercomunitario/thumbs/06.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2003-culto-intercomunitario" data-index="6" aria-label="Apri foto 7 di 8: Culto intercomunitario"><img src="/galleria/2003-culto-intercomunitario/thumbs/07.jpg" alt="" loading="lazy" /></button>
+        <button class="photo-thumb" data-album="album-2003-culto-intercomunitario" data-index="7" aria-label="Apri foto 8 di 8: Culto intercomunitario"><img src="/galleria/2003-culto-intercomunitario/thumbs/08.jpg" alt="" loading="lazy" /></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto a schermo intero" hidden>
+  <button class="lb-close" id="lbClose" aria-label="Chiudi">&times;</button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="Foto precedente">&#8249;</button>
+  <figure class="lb-figure">
+    <img id="lbImg" alt="" />
+    <figcaption id="lbCaption"></figcaption>
+  </figure>
+  <button class="lb-nav lb-next" id="lbNext" aria-label="Foto successiva">&#8250;</button>
+</div>
+
+<script>
+window.GALLERIA = {"album-2019-lasciate-che-i-bambini-vengano-a-me": {"title": "Lasciate che i bambini vengano a me", "photos": ["/galleria/2019-lasciate-che-i-bambini-vengano-a-me/01.jpg", "/galleria/2019-lasciate-che-i-bambini-vengano-a-me/02.jpg", "/galleria/2019-lasciate-che-i-bambini-vengano-a-me/03.jpg", "/galleria/2019-lasciate-che-i-bambini-vengano-a-me/04.jpg", "/galleria/2019-lasciate-che-i-bambini-vengano-a-me/05.jpg", "/galleria/2019-lasciate-che-i-bambini-vengano-a-me/06.jpg", "/galleria/2019-lasciate-che-i-bambini-vengano-a-me/07.jpg", "/galleria/2019-lasciate-che-i-bambini-vengano-a-me/08.jpg", "/galleria/2019-lasciate-che-i-bambini-vengano-a-me/09.jpg", "/galleria/2019-lasciate-che-i-bambini-vengano-a-me/10.jpg", "/galleria/2019-lasciate-che-i-bambini-vengano-a-me/11.jpg", "/galleria/2019-lasciate-che-i-bambini-vengano-a-me/12.jpg"]}, "album-2017-il-dono-di-dio": {"title": "Il dono di Dio", "photos": ["/galleria/2017-il-dono-di-dio/01.jpg", "/galleria/2017-il-dono-di-dio/02.jpg", "/galleria/2017-il-dono-di-dio/03.jpg", "/galleria/2017-il-dono-di-dio/04.jpg", "/galleria/2017-il-dono-di-dio/05.jpg", "/galleria/2017-il-dono-di-dio/06.jpg", "/galleria/2017-il-dono-di-dio/07.jpg", "/galleria/2017-il-dono-di-dio/08.jpg", "/galleria/2017-il-dono-di-dio/09.jpg", "/galleria/2017-il-dono-di-dio/10.jpg", "/galleria/2017-il-dono-di-dio/11.jpg", "/galleria/2017-il-dono-di-dio/12.jpg", "/galleria/2017-il-dono-di-dio/13.jpg", "/galleria/2017-il-dono-di-dio/14.jpg", "/galleria/2017-il-dono-di-dio/15.jpg", "/galleria/2017-il-dono-di-dio/16.jpg", "/galleria/2017-il-dono-di-dio/17.jpg", "/galleria/2017-il-dono-di-dio/18.jpg", "/galleria/2017-il-dono-di-dio/19.jpg", "/galleria/2017-il-dono-di-dio/20.jpg", "/galleria/2017-il-dono-di-dio/21.jpg", "/galleria/2017-il-dono-di-dio/22.jpg", "/galleria/2017-il-dono-di-dio/23.jpg", "/galleria/2017-il-dono-di-dio/24.jpg", "/galleria/2017-il-dono-di-dio/25.jpg"]}, "album-2014-ii-convegno-imprenditori-cristiani-a-d-i": {"title": "II Convegno Imprenditori Cristiani A.D.I.", "photos": ["/galleria/2014-ii-convegno-imprenditori-cristiani-a-d-i/01.jpg", "/galleria/2014-ii-convegno-imprenditori-cristiani-a-d-i/02.jpg", "/galleria/2014-ii-convegno-imprenditori-cristiani-a-d-i/03.jpg", "/galleria/2014-ii-convegno-imprenditori-cristiani-a-d-i/04.jpg", "/galleria/2014-ii-convegno-imprenditori-cristiani-a-d-i/05.jpg", "/galleria/2014-ii-convegno-imprenditori-cristiani-a-d-i/06.jpg", "/galleria/2014-ii-convegno-imprenditori-cristiani-a-d-i/07.jpg", "/galleria/2014-ii-convegno-imprenditori-cristiani-a-d-i/08.jpg"]}, "album-2014-palermo-ama-palermo": {"title": "Palermo ama Palermo", "photos": ["/galleria/2014-palermo-ama-palermo/01.jpg", "/galleria/2014-palermo-ama-palermo/02.jpg", "/galleria/2014-palermo-ama-palermo/03.jpg"]}, "album-2012-xxv-incontro-giovanile-interprovinciale": {"title": "XXV Incontro giovanile interprovinciale", "photos": ["/galleria/2012-xxv-incontro-giovanile-interprovinciale/01.jpg", "/galleria/2012-xxv-incontro-giovanile-interprovinciale/02.jpg", "/galleria/2012-xxv-incontro-giovanile-interprovinciale/03.jpg", "/galleria/2012-xxv-incontro-giovanile-interprovinciale/04.jpg", "/galleria/2012-xxv-incontro-giovanile-interprovinciale/05.jpg", "/galleria/2012-xxv-incontro-giovanile-interprovinciale/06.jpg", "/galleria/2012-xxv-incontro-giovanile-interprovinciale/07.jpg", "/galleria/2012-xxv-incontro-giovanile-interprovinciale/08.jpg", "/galleria/2012-xxv-incontro-giovanile-interprovinciale/09.jpg"]}, "album-2012-le-note-della-fede": {"title": "Le Note della Fede", "photos": ["/galleria/2012-le-note-della-fede/01.jpg", "/galleria/2012-le-note-della-fede/02.jpg", "/galleria/2012-le-note-della-fede/03.jpg", "/galleria/2012-le-note-della-fede/04.jpg", "/galleria/2012-le-note-della-fede/05.jpg", "/galleria/2012-le-note-della-fede/06.jpg", "/galleria/2012-le-note-della-fede/07.jpg"]}, "album-2011-ruth": {"title": "Ruth", "photos": ["/galleria/2011-ruth/01.jpg", "/galleria/2011-ruth/02.jpg", "/galleria/2011-ruth/03.jpg", "/galleria/2011-ruth/04.jpg", "/galleria/2011-ruth/05.jpg", "/galleria/2011-ruth/06.jpg", "/galleria/2011-ruth/07.jpg", "/galleria/2011-ruth/08.jpg", "/galleria/2011-ruth/09.jpg", "/galleria/2011-ruth/10.jpg", "/galleria/2011-ruth/11.jpg", "/galleria/2011-ruth/12.jpg", "/galleria/2011-ruth/13.jpg", "/galleria/2011-ruth/14.jpg", "/galleria/2011-ruth/15.jpg", "/galleria/2011-ruth/16.jpg", "/galleria/2011-ruth/17.jpg", "/galleria/2011-ruth/18.jpg", "/galleria/2011-ruth/19.jpg", "/galleria/2011-ruth/20.jpg"]}, "album-2010-serata-di-lode-e-adorazione": {"title": "Serata di lode e adorazione", "photos": ["/galleria/2010-serata-di-lode-e-adorazione/01.jpg", "/galleria/2010-serata-di-lode-e-adorazione/02.jpg", "/galleria/2010-serata-di-lode-e-adorazione/03.jpg", "/galleria/2010-serata-di-lode-e-adorazione/04.jpg", "/galleria/2010-serata-di-lode-e-adorazione/05.jpg", "/galleria/2010-serata-di-lode-e-adorazione/06.jpg", "/galleria/2010-serata-di-lode-e-adorazione/07.jpg", "/galleria/2010-serata-di-lode-e-adorazione/08.jpg", "/galleria/2010-serata-di-lode-e-adorazione/09.jpg", "/galleria/2010-serata-di-lode-e-adorazione/10.jpg", "/galleria/2010-serata-di-lode-e-adorazione/11.jpg", "/galleria/2010-serata-di-lode-e-adorazione/12.jpg", "/galleria/2010-serata-di-lode-e-adorazione/13.jpg", "/galleria/2010-serata-di-lode-e-adorazione/14.jpg", "/galleria/2010-serata-di-lode-e-adorazione/15.jpg", "/galleria/2010-serata-di-lode-e-adorazione/16.jpg", "/galleria/2010-serata-di-lode-e-adorazione/17.jpg", "/galleria/2010-serata-di-lode-e-adorazione/18.jpg", "/galleria/2010-serata-di-lode-e-adorazione/19.jpg", "/galleria/2010-serata-di-lode-e-adorazione/20.jpg", "/galleria/2010-serata-di-lode-e-adorazione/21.jpg", "/galleria/2010-serata-di-lode-e-adorazione/22.jpg", "/galleria/2010-serata-di-lode-e-adorazione/23.jpg", "/galleria/2010-serata-di-lode-e-adorazione/24.jpg", "/galleria/2010-serata-di-lode-e-adorazione/25.jpg", "/galleria/2010-serata-di-lode-e-adorazione/26.jpg", "/galleria/2010-serata-di-lode-e-adorazione/27.jpg"]}, "album-2010-conclusione-della-scuola-di-cultura-biblica": {"title": "Conclusione della Scuola di Cultura Biblica", "photos": ["/galleria/2010-conclusione-della-scuola-di-cultura-biblica/01.jpg", "/galleria/2010-conclusione-della-scuola-di-cultura-biblica/02.jpg", "/galleria/2010-conclusione-della-scuola-di-cultura-biblica/03.jpg", "/galleria/2010-conclusione-della-scuola-di-cultura-biblica/04.jpg", "/galleria/2010-conclusione-della-scuola-di-cultura-biblica/05.jpg", "/galleria/2010-conclusione-della-scuola-di-cultura-biblica/06.jpg", "/galleria/2010-conclusione-della-scuola-di-cultura-biblica/07.jpg", "/galleria/2010-conclusione-della-scuola-di-cultura-biblica/08.jpg", "/galleria/2010-conclusione-della-scuola-di-cultura-biblica/09.jpg", "/galleria/2010-conclusione-della-scuola-di-cultura-biblica/10.jpg", "/galleria/2010-conclusione-della-scuola-di-cultura-biblica/11.jpg", "/galleria/2010-conclusione-della-scuola-di-cultura-biblica/12.jpg", "/galleria/2010-conclusione-della-scuola-di-cultura-biblica/13.jpg", "/galleria/2010-conclusione-della-scuola-di-cultura-biblica/14.jpg", "/galleria/2010-conclusione-della-scuola-di-cultura-biblica/15.jpg", "/galleria/2010-conclusione-della-scuola-di-cultura-biblica/16.jpg", "/galleria/2010-conclusione-della-scuola-di-cultura-biblica/17.jpg"]}, "album-2010-tenda-di-evangelizzazione": {"title": "Tenda di Evangelizzazione", "photos": ["/galleria/2010-tenda-di-evangelizzazione/01.jpg", "/galleria/2010-tenda-di-evangelizzazione/02.jpg", "/galleria/2010-tenda-di-evangelizzazione/03.jpg", "/galleria/2010-tenda-di-evangelizzazione/04.jpg", "/galleria/2010-tenda-di-evangelizzazione/05.jpg", "/galleria/2010-tenda-di-evangelizzazione/06.jpg", "/galleria/2010-tenda-di-evangelizzazione/07.jpg", "/galleria/2010-tenda-di-evangelizzazione/08.jpg", "/galleria/2010-tenda-di-evangelizzazione/09.jpg", "/galleria/2010-tenda-di-evangelizzazione/10.jpg", "/galleria/2010-tenda-di-evangelizzazione/11.jpg", "/galleria/2010-tenda-di-evangelizzazione/12.jpg", "/galleria/2010-tenda-di-evangelizzazione/13.jpg", "/galleria/2010-tenda-di-evangelizzazione/14.jpg", "/galleria/2010-tenda-di-evangelizzazione/15.jpg"]}, "album-2009-la-scuola-di-cultura-biblica-a-palermo": {"title": "La Scuola di Cultura Biblica a Palermo", "photos": ["/galleria/2009-la-scuola-di-cultura-biblica-a-palermo/01.jpg", "/galleria/2009-la-scuola-di-cultura-biblica-a-palermo/02.jpg", "/galleria/2009-la-scuola-di-cultura-biblica-a-palermo/03.jpg", "/galleria/2009-la-scuola-di-cultura-biblica-a-palermo/04.jpg", "/galleria/2009-la-scuola-di-cultura-biblica-a-palermo/05.jpg", "/galleria/2009-la-scuola-di-cultura-biblica-a-palermo/06.jpg", "/galleria/2009-la-scuola-di-cultura-biblica-a-palermo/07.jpg", "/galleria/2009-la-scuola-di-cultura-biblica-a-palermo/08.jpg", "/galleria/2009-la-scuola-di-cultura-biblica-a-palermo/09.jpg"]}, "album-2007-centenario-del-movimento-pentecostale-italiano": {"title": "Centenario del Movimento Pentecostale Italiano", "photos": ["/galleria/2007-centenario-del-movimento-pentecostale-italiano/01.jpg", "/galleria/2007-centenario-del-movimento-pentecostale-italiano/02.jpg", "/galleria/2007-centenario-del-movimento-pentecostale-italiano/03.jpg", "/galleria/2007-centenario-del-movimento-pentecostale-italiano/04.jpg", "/galleria/2007-centenario-del-movimento-pentecostale-italiano/05.jpg", "/galleria/2007-centenario-del-movimento-pentecostale-italiano/06.jpg", "/galleria/2007-centenario-del-movimento-pentecostale-italiano/07.jpg", "/galleria/2007-centenario-del-movimento-pentecostale-italiano/08.jpg", "/galleria/2007-centenario-del-movimento-pentecostale-italiano/09.jpg", "/galleria/2007-centenario-del-movimento-pentecostale-italiano/10.jpg"]}, "album-2006-raduno-pastorale-regionale-a-palermo": {"title": "Raduno Pastorale Regionale a Palermo", "photos": ["/galleria/2006-raduno-pastorale-regionale-a-palermo/01.jpg", "/galleria/2006-raduno-pastorale-regionale-a-palermo/02.jpg", "/galleria/2006-raduno-pastorale-regionale-a-palermo/03.jpg", "/galleria/2006-raduno-pastorale-regionale-a-palermo/04.jpg", "/galleria/2006-raduno-pastorale-regionale-a-palermo/05.jpg", "/galleria/2006-raduno-pastorale-regionale-a-palermo/06.jpg", "/galleria/2006-raduno-pastorale-regionale-a-palermo/07.jpg", "/galleria/2006-raduno-pastorale-regionale-a-palermo/08.jpg"]}, "album-2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani": {"title": "Raduno delle chiese A.D.I. di Palermo e Trapani", "photos": ["/galleria/2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani/01.jpg", "/galleria/2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani/02.jpg", "/galleria/2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani/03.jpg", "/galleria/2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani/04.jpg", "/galleria/2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani/05.jpg", "/galleria/2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani/06.jpg", "/galleria/2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani/07.jpg", "/galleria/2005-raduno-delle-chiese-a-d-i-di-palermo-e-trapani/08.jpg"]}, "album-2003-il-coro-al-raduno-di-acireale": {"title": "Il Coro al Raduno di Acireale", "photos": ["/galleria/2003-il-coro-al-raduno-di-acireale/01.jpg", "/galleria/2003-il-coro-al-raduno-di-acireale/02.jpg", "/galleria/2003-il-coro-al-raduno-di-acireale/03.jpg", "/galleria/2003-il-coro-al-raduno-di-acireale/04.jpg"]}, "album-2003-culto-intercomunitario": {"title": "Culto intercomunitario", "photos": ["/galleria/2003-culto-intercomunitario/01.jpg", "/galleria/2003-culto-intercomunitario/02.jpg", "/galleria/2003-culto-intercomunitario/03.jpg", "/galleria/2003-culto-intercomunitario/04.jpg", "/galleria/2003-culto-intercomunitario/05.jpg", "/galleria/2003-culto-intercomunitario/06.jpg", "/galleria/2003-culto-intercomunitario/07.jpg", "/galleria/2003-culto-intercomunitario/08.jpg"]}};
+</script>
+<script src="js/galleria.js" defer></script>
+
+<!-- CTA -->
+<div class="cta-band">
+  <div class="container">
+    <h2 class="fade-up">Vieni a conoscere la nostra comunità</h2>
+    <div class="cta-buttons fade-up">
+      <a href="contatti.html" class="btn btn-outline">Dove siamo</a>
+      <a href="attivita.html" class="btn btn-primary">Tutti gli orari</a>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <img src="/brand-assets/logo.png" alt="Logo" />
+          <div class="footer-logo-text">Chiesa ADI Palermo Noce<span>Chiesa Cristiana Evangelica</span></div>
+        </div>
+        <p>Una comunità cristiana evangelica nel cuore di Palermo.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/chiesaadipalermo/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+          <a href="https://www.facebook.com/chiesaadipalermo" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+          <a href="https://www.youtube.com/playlist?list=PLgoU4Pgp_MNgvHWhIfp7NLGrxXuLIQJv3" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+          <a href="https://open.spotify.com/show/7ikDmdK8Y1XODwhmMAkDoq?si=fda9ae6869cb4ac3" target="_blank" rel="noopener" aria-label="Spotify"><svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Pagine</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="attivita.html">Attività</a></li>
+          <li><a href="culti.html">Culti</a></li>
+          <li><a href="galleria.html">Galleria</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contatti.html">Contatti</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Media</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/playlist?list=PLgoU4Pgp_MNgvHWhIfp7NLGrxXuLIQJv3" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://open.spotify.com/show/7ikDmdK8Y1XODwhmMAkDoq?si=fda9ae6869cb4ac3" target="_blank" rel="noopener">Spotify Podcast</a></li>
+          <li><a href="https://www.instagram.com/chiesaadipalermo/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.facebook.com/chiesaadipalermo" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contatti</h4>
+        <ul>
+          <li><a href="https://maps.google.com/?q=Via+G.+Savagnone+13+Palermo" target="_blank" rel="noopener">Via G. Savagnone, 13<br>Palermo</a></li>
+          <li><a href="tel:091303296">091 303296</a></li>
+          <li><a href="contatti.html">Scrivici</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2024 Chiesa ADI Palermo Noce. Tutti i diritti riservati.</span>
+      <span>Parte delle <a href="https://www.adi.it" target="_blank" rel="noopener">Assemblee di Dio in Italia</a></span>
+      <span><a href="cookie-policy.html">Cookie Policy</a></span>
+    </div>
+  </div>
+</footer>
+
+<script type="text/javascript" src="https://embeds.iubenda.com/widgets/7d039058-a95b-4390-b3ff-5e0c90e2f912.js"></script>
+</body>
+</html>
