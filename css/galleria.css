@@ -1,0 +1,85 @@
+/* ============================================================
+   Galleria fotografica
+   ============================================================ */
+.album-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+.album-card {
+  display: block;
+  background: var(--white);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition);
+  color: inherit;
+  text-decoration: none;
+}
+.album-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+.album-cover { position: relative; aspect-ratio: 4 / 3; background: var(--gray-mid); overflow: hidden; }
+.album-cover img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease; }
+.album-card:hover .album-cover img { transform: scale(1.04); }
+.album-count {
+  position: absolute; right: .75rem; bottom: .75rem;
+  background: rgba(13, 61, 110, .85); color: #fff;
+  font-size: .8rem; font-weight: 600; padding: .25rem .6rem; border-radius: 999px;
+}
+.album-card-body { padding: 1rem 1.1rem 1.2rem; }
+.album-card-body h3 { font-size: 1.05rem; margin: 0 0 .3rem; color: var(--text); line-height: 1.3; }
+.album-card-body p { margin: 0; font-size: .88rem; color: var(--gray-text); }
+
+.albums-wrap { background: var(--gray-bg); }
+.album-section { scroll-margin-top: 90px; padding: 2rem 0; border-bottom: 1px solid var(--gray-mid); }
+.album-section:last-child { border-bottom: 0; }
+.album-section-head {
+  display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem;
+  margin-bottom: 1.25rem; flex-wrap: wrap;
+}
+.album-section-head h3 { margin: 0 0 .25rem; font-size: 1.35rem; color: var(--blue-dark); }
+.album-section-head p { margin: 0; color: var(--gray-text); font-size: .92rem; }
+.album-back { font-size: .9rem; color: var(--blue); font-weight: 600; text-decoration: none; white-space: nowrap; }
+.album-back:hover { text-decoration: underline; }
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: .6rem;
+}
+.photo-thumb {
+  padding: 0; border: 0; cursor: zoom-in; background: var(--gray-mid);
+  aspect-ratio: 1; border-radius: 8px; overflow: hidden; display: block;
+}
+.photo-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .35s ease, opacity .35s ease; }
+.photo-thumb:hover img { transform: scale(1.06); }
+.photo-thumb:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+
+/* Lightbox */
+.lightbox {
+  position: fixed; inset: 0; z-index: 2000;
+  background: rgba(8, 20, 38, .95);
+  display: flex; align-items: center; justify-content: center;
+}
+.lightbox[hidden] { display: none; }
+.lb-figure { margin: 0; max-width: 92vw; max-height: 88vh; display: flex; flex-direction: column; align-items: center; }
+.lb-figure img { max-width: 92vw; max-height: 80vh; object-fit: contain; border-radius: 6px; box-shadow: 0 10px 40px rgba(0,0,0,.5); }
+.lb-figure figcaption { color: rgba(255,255,255,.85); font-size: .92rem; margin-top: .9rem; text-align: center; }
+.lb-close, .lb-nav {
+  position: absolute; background: rgba(255,255,255,.12); color: #fff; border: 0; cursor: pointer;
+  border-radius: 50%; width: 48px; height: 48px; font-size: 2rem; line-height: 1;
+  display: flex; align-items: center; justify-content: center; transition: background var(--transition);
+}
+.lb-close:hover, .lb-nav:hover { background: rgba(255,255,255,.25); }
+.lb-close { top: 1rem; right: 1rem; font-size: 1.8rem; }
+.lb-prev { left: 1rem; top: 50%; transform: translateY(-50%); }
+.lb-next { right: 1rem; top: 50%; transform: translateY(-50%); }
+
+@media (max-width: 640px) {
+  .album-grid { grid-template-columns: 1fr 1fr; gap: .9rem; }
+  .album-card-body { padding: .7rem .75rem .85rem; }
+  .album-card-body h3 { font-size: .92rem; }
+  .album-card-body p { font-size: .78rem; }
+  .photo-grid { grid-template-columns: repeat(3, 1fr); gap: .35rem; }
+  .lb-nav { top: auto; bottom: 1rem; transform: none; }
+  .lb-figure img { max-height: 72vh; }
+}
