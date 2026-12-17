@@ -1,0 +1,30 @@
+/* Archivio culti */
+.arch-tools { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; margin-bottom: 1.5rem; }
+.arch-years { display: flex; flex-wrap: wrap; gap: .4rem; }
+.arch-years button {
+  border: 1px solid var(--gray-mid); background: var(--white); color: var(--text);
+  padding: .4rem .8rem; border-radius: 999px; font: inherit; font-size: .9rem; cursor: pointer;
+  transition: background var(--transition), color var(--transition), border-color var(--transition);
+}
+.arch-years button:hover { border-color: var(--blue); color: var(--blue); }
+.arch-years button[aria-selected="true"] { background: var(--blue); border-color: var(--blue); color: #fff; }
+.arch-search {
+  flex: 1 1 220px; max-width: 320px; padding: .6rem .9rem; border-radius: 999px;
+  border: 1px solid var(--gray-mid); font: inherit; font-size: .95rem;
+}
+.arch-search:focus { outline: 2px solid var(--blue); outline-offset: 1px; }
+.arch-list { display: grid; gap: .75rem; }
+.arch-item {
+  display: grid; grid-template-columns: 1fr minmax(260px, 360px); gap: 1rem; align-items: center;
+  background: var(--white); border: 1px solid var(--gray-mid); border-radius: var(--radius); padding: .9rem 1.1rem;
+}
+.arch-date { font-size: .8rem; font-weight: 600; color: var(--blue); text-transform: uppercase; letter-spacing: .03em; }
+.arch-item h3 { font-size: 1rem; margin: .2rem 0 0; color: var(--text); line-height: 1.35; }
+.arch-item audio { width: 100%; height: 40px; }
+.arch-msg { text-align: center; color: var(--gray-text); padding: 2.5rem 0; }
+.arch-note { text-align: center; color: var(--gray-text); font-size: .9rem; margin-top: 2rem; }
+.arch-note a { color: var(--blue); }
+@media (max-width: 700px) {
+  .arch-item { grid-template-columns: 1fr; gap: .6rem; }
+  .arch-search { max-width: none; }
+}
