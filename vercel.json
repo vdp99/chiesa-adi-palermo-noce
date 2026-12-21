@@ -2885,6 +2885,56 @@
    "statusCode": 301
   },
   {
+   "source": "/dai-nostri-culti/70-registrazione-video-dei-culti/:p(.*2017.*)",
+   "destination": "/archivio-culti.html#2017",
+   "statusCode": 301
+  },
+  {
+   "source": "/dai-nostri-culti/70-registrazione-video-dei-culti/:p(.*2018.*)",
+   "destination": "/archivio-culti.html#2018",
+   "statusCode": 301
+  },
+  {
+   "source": "/dai-nostri-culti/70-registrazione-video-dei-culti/:p(.*2019.*)",
+   "destination": "/archivio-culti.html#2019",
+   "statusCode": 301
+  },
+  {
+   "source": "/dai-nostri-culti/70-registrazione-video-dei-culti/:p(.*2020.*)",
+   "destination": "/archivio-culti.html#2020",
+   "statusCode": 301
+  },
+  {
+   "source": "/dai-nostri-culti/70-registrazione-video-dei-culti/:p(.*2021.*)",
+   "destination": "/archivio-culti.html#2021",
+   "statusCode": 301
+  },
+  {
+   "source": "/dai-nostri-culti/70-registrazione-video-dei-culti/:p(.*2022.*)",
+   "destination": "/archivio-culti.html#2022",
+   "statusCode": 301
+  },
+  {
+   "source": "/dai-nostri-culti/70-registrazione-video-dei-culti/:p(.*2023.*)",
+   "destination": "/archivio-culti.html#2023",
+   "statusCode": 301
+  },
+  {
+   "source": "/dai-nostri-culti/70-registrazione-video-dei-culti/:p(.*2024.*)",
+   "destination": "/archivio-culti.html#2024",
+   "statusCode": 301
+  },
+  {
+   "source": "/dai-nostri-culti/70-registrazione-video-dei-culti/:p(.*2025.*)",
+   "destination": "/archivio-culti.html#2025",
+   "statusCode": 301
+  },
+  {
+   "source": "/dai-nostri-culti/70-registrazione-video-dei-culti/:path*",
+   "destination": "/archivio-culti.html",
+   "statusCode": 301
+  },
+  {
    "source": "/dai-nostri-culti/:path*",
    "destination": "/culti.html",
    "statusCode": 301
