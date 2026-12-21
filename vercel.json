@@ -2765,7 +2765,7 @@
   },
   {
    "source": "/index.php",
-   "destination": "/culti.html",
+   "destination": "/cantici.html",
    "statusCode": 301,
    "has": [
     {
@@ -3006,12 +3006,12 @@
   },
   {
    "source": "/download",
-   "destination": "/culti.html",
+   "destination": "/cantici.html",
    "statusCode": 301
   },
   {
    "source": "/download/:path*",
-   "destination": "/culti.html",
+   "destination": "/cantici.html",
    "statusCode": 301
   },
   {
@@ -3112,6 +3112,26 @@
   {
    "source": "/administrator/:path*",
    "destination": "/",
+   "statusCode": 301
+  },
+  {
+   "source": "/component/phocadownload",
+   "destination": "/cantici.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/component/phocadownload/:path*",
+   "destination": "/cantici.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/component/phocagallery",
+   "destination": "/galleria.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/component/phocagallery/:path*",
+   "destination": "/galleria.html",
    "statusCode": 301
   },
   {
