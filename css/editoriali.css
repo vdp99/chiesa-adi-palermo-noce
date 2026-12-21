@@ -49,3 +49,4 @@
   .ed-card p { display: none; }
 }
 .ed-body figure.ed-fig img { max-height: 560px; width: auto; display: block; margin: 0 auto; }
+.ed-body a { overflow-wrap: anywhere; }

@@ -28,3 +28,29 @@
   .arch-item { grid-template-columns: 1fr; gap: .6rem; }
   .arch-search { max-width: none; }
 }
+/* video nell'archivio */
+.arch-item.has-video { grid-template-columns: 1fr 280px; align-items: center; }
+.arch-media { display: grid; gap: .6rem; }
+.arch-video {
+  position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 0;
+  border-radius: 8px; overflow: hidden; background: #000; cursor: pointer;
+}
+.arch-video img { width: 100%; height: 100%; object-fit: cover; display: block; opacity: .85; transition: opacity var(--transition); }
+.arch-video:hover img { opacity: 1; }
+.arch-play {
+  position: absolute; left: 50%; top: 50%; width: 56px; height: 40px; transform: translate(-50%, -50%);
+  background: #FF0000; border-radius: 10px;
+}
+.arch-play::after {
+  content: ''; position: absolute; left: 50%; top: 50%; transform: translate(-35%, -50%);
+  border-style: solid; border-width: 9px 0 9px 15px; border-color: transparent transparent transparent #fff;
+}
+.arch-video-label {
+  position: absolute; left: .6rem; bottom: .5rem; color: #fff; font-size: .8rem; font-weight: 600;
+  background: rgba(0,0,0,.55); padding: .15rem .5rem; border-radius: 999px;
+}
+.arch-video-frame { position: relative; aspect-ratio: 16 / 9; }
+.arch-video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: 8px; }
+@media (max-width: 700px) { .arch-item.has-video { grid-template-columns: 1fr; } }
+.arch-video { max-width: 280px; }
+@media (max-width: 700px) { .arch-video { max-width: none; } }

@@ -984,6 +984,11 @@ section.gray { background: var(--gray-bg); }
   font-weight: 700;
   white-space: nowrap;
 }
+@media (max-width: 480px) {
+  .blog-cat-header { flex-wrap: wrap; gap: .5rem .75rem; }
+  .blog-cat-header h3 { white-space: normal; }
+  .blog-cat-header::after { flex-basis: 100%; }
+}
 
 /* ── Timeline history ── */
 .history-timeline {
