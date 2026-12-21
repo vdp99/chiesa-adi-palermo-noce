@@ -105,3 +105,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 });
+
+/* Anno corrente nel footer */
+document.querySelectorAll('.js-year').forEach(function (el) { el.textContent = new Date().getFullYear(); });
