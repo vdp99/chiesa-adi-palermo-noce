@@ -78,5 +78,8 @@
   }, true);
   searchEl.addEventListener('input', render);
 
-  select(YEARS[0]);
+  // apre l'anno indicato nell'indirizzo (es. archivio-culti.html#2015), arrivando dai vecchi link
+  const fromHash = parseInt(location.hash.slice(1), 10);
+  select(YEARS.includes(fromHash) ? fromHash : YEARS[0]);
+  window.addEventListener('hashchange', () => { const y = parseInt(location.hash.slice(1), 10); if (YEARS.includes(y)) select(y); });
 })();
