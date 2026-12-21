@@ -1,0 +1,9 @@
+/* pagina Cantici */
+.cant-nav { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; margin-bottom: 1rem; }
+.cant-nav a { padding: .45rem 1rem; border-radius: 999px; border: 1px solid var(--gray-mid); background: var(--white); color: var(--text); text-decoration: none; font-weight: 600; font-size: .9rem; }
+.cant-nav a span { color: var(--gray-text); font-weight: 400; margin-left: .25rem; }
+.cant-nav a:hover { border-color: var(--blue); color: var(--blue); }
+.cant-h2 { margin: 2.5rem 0 .3rem; font-size: 1.5rem; scroll-margin-top: 90px; }
+.cant-desc { color: var(--gray-text); margin: 0 0 1rem; }
+.cant-dl { display: inline-block; margin-top: .3rem; font-size: .85rem; color: var(--blue); }
+.arch-item.cant-midi { grid-template-columns: 1fr; }
