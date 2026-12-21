@@ -1,0 +1,3083 @@
+{
+ "$schema": "https://openapi.vercel.sh/vercel.json",
+ "redirects": [
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(50(?:-.*)?)",
+   "destination": "/blog-niente-scalpello.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(49(?:-.*)?)",
+   "destination": "/blog-qualcosa-da-scoprire.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(48(?:-.*)?)",
+   "destination": "/blog-gesu-a-casa-tua.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(47(?:-.*)?)",
+   "destination": "/blog-due-domande-importanti.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(46(?:-.*)?)",
+   "destination": "/blog-un-altro-compleanno.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(45(?:-.*)?)",
+   "destination": "/blog-per-orientarsi.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(89(?:-.*)?)",
+   "destination": "/blog-dottrina-cattolica-evangelica.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(76(?:-.*)?)",
+   "destination": "/blog-sorte-eterna-chi-non-ha-sentito-gesu.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(75(?:-.*)?)",
+   "destination": "/blog-lapocalisse.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(62(?:-.*)?)",
+   "destination": "/blog-proverbi.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(694(?:-.*)?)",
+   "destination": "/blog-storia-riforma-protestante.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(553(?:-.*)?)",
+   "destination": "/blog-musica-chiesa.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(482(?:-.*)?)",
+   "destination": "/blog-genitori-figli.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(209(?:-.*)?)",
+   "destination": "/blog-conflitti-interpersonali.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(80(?:-.*)?)",
+   "destination": "/blog-breve-storia-musica-cristiana.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(79(?:-.*)?)",
+   "destination": "/blog-donazione-organi.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(78(?:-.*)?)",
+   "destination": "/blog-rapporto-di-coppia.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(77(?:-.*)?)",
+   "destination": "/blog-anni-difficili.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(57(?:-.*)?)",
+   "destination": "/blog-solitudine.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(56(?:-.*)?)",
+   "destination": "/blog-sofferenze.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(55(?:-.*)?)",
+   "destination": "/blog-dubbio-interiore.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(54(?:-.*)?)",
+   "destination": "/blog-dipendenze.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(53(?:-.*)?)",
+   "destination": "/blog-depressione.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(52(?:-.*)?)",
+   "destination": "/blog-delusioni-servizio-cristiano.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(51(?:-.*)?)",
+   "destination": "/blog-affanni-vita.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(208(?:-.*)?)",
+   "destination": "/blog-lot.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(207(?:-.*)?)",
+   "destination": "/blog-sansone.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:cat/:p(280(?:-.*)?)",
+   "destination": "/blog-arca-del-patto.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(938(?:-.*)?)",
+   "destination": "/editoriale-con-l-aiuto-di-dio.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(937(?:-.*)?)",
+   "destination": "/editoriale-aperti-nonostante-tutto.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(936(?:-.*)?)",
+   "destination": "/editoriale-tempo-di-preghiera.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(910(?:-.*)?)",
+   "destination": "/editoriale-porte-aperte-o-meglio-socchiuse.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(900(?:-.*)?)",
+   "destination": "/editoriale-verso-la-fase-due.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(877(?:-.*)?)",
+   "destination": "/editoriale-comunicazione.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(839(?:-.*)?)",
+   "destination": "/editoriale-un-grande-passo-per-l-umaniita.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(833(?:-.*)?)",
+   "destination": "/editoriale-lasciate-che-i-bambini-vengano-a-me.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(782(?:-.*)?)",
+   "destination": "/editoriale-vittoria-o-sconfitta.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(774(?:-.*)?)",
+   "destination": "/editoriale-cristianesimo-fai-da-te.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(771(?:-.*)?)",
+   "destination": "/editoriale-si-riprende.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(734(?:-.*)?)",
+   "destination": "/editoriale-talvolta-i-sogni-si-avverano.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(731(?:-.*)?)",
+   "destination": "/editoriale-xxxii-incontro-regionale-giovanile-delle-chiese-a-d-i-della.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(726(?:-.*)?)",
+   "destination": "/editoriale-anche-un-vangelo-light.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(714(?:-.*)?)",
+   "destination": "/editoriale-capitale-di-quale-cultura.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(713(?:-.*)?)",
+   "destination": "/editoriale-un-ministero-per-la-solitudine.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(705(?:-.*)?)",
+   "destination": "/editoriale-xxx-incontro-giovanile-interprovinciale.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(691(?:-.*)?)",
+   "destination": "/editoriale-ieri-oggi-domani.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(664(?:-.*)?)",
+   "destination": "/editoriale-il-coraggio-della-coerenza.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(656(?:-.*)?)",
+   "destination": "/editoriale-per-raggiungerne-quanti-piu-possibile.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(647(?:-.*)?)",
+   "destination": "/editoriale-il-nostro-8-aprile.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(642(?:-.*)?)",
+   "destination": "/editoriale-il-dono-di-dio.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(633(?:-.*)?)",
+   "destination": "/editoriale-vicini-a-chi-e-lontano.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(626(?:-.*)?)",
+   "destination": "/editoriale-palermo-la-cultura-i-valori-della-fede.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(622(?:-.*)?)",
+   "destination": "/editoriale-il-miracolo-della-pentecoste.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(616(?:-.*)?)",
+   "destination": "/editoriale-xxix-incontro-giovanile-interprovinciale.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(601(?:-.*)?)",
+   "destination": "/editoriale-da-tutte-le-nazioni.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(593(?:-.*)?)",
+   "destination": "/editoriale-a-mondello.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(589(?:-.*)?)",
+   "destination": "/editoriale-battesimi.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(587(?:-.*)?)",
+   "destination": "/editoriale-in-giro-per-la-citta.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(584(?:-.*)?)",
+   "destination": "/editoriale-fui-straniero-e-mi-accoglieste.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(581(?:-.*)?)",
+   "destination": "/editoriale-smart-people.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(572(?:-.*)?)",
+   "destination": "/editoriale-sacro-e-profano.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(569(?:-.*)?)",
+   "destination": "/editoriale-xxx-incontro-regionale-giovanile-delle-chiese-a-d-i-della-si.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(559(?:-.*)?)",
+   "destination": "/editoriale-battesimi-2.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(555(?:-.*)?)",
+   "destination": "/editoriale-due-contributi-interessanti.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(551(?:-.*)?)",
+   "destination": "/editoriale-xxviii-incontro-giovanile-interprovinciale.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(548(?:-.*)?)",
+   "destination": "/editoriale-un-precursore-della-riforma.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(546(?:-.*)?)",
+   "destination": "/editoriale-culto-di-lode-ed-evangelizzazione.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(540(?:-.*)?)",
+   "destination": "/editoriale-quel-che-nuoce-veramente.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(537(?:-.*)?)",
+   "destination": "/editoriale-la-nostra-gara.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(531(?:-.*)?)",
+   "destination": "/editoriale-bisogni-veri-e-necessita-indotte.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(520(?:-.*)?)",
+   "destination": "/editoriale-battesimi-3.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(511(?:-.*)?)",
+   "destination": "/editoriale-vita-in-abbondanza.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(505(?:-.*)?)",
+   "destination": "/editoriale-emergenza-senza-fine.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(496(?:-.*)?)",
+   "destination": "/editoriale-rinnovata-speranza.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(494(?:-.*)?)",
+   "destination": "/editoriale-per-non-dimenticare.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(490(?:-.*)?)",
+   "destination": "/editoriale-le-stragi-sono-tutte-uguali.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(486(?:-.*)?)",
+   "destination": "/editoriale-quota-centomila.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(476(?:-.*)?)",
+   "destination": "/editoriale-battesimi-4.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(468(?:-.*)?)",
+   "destination": "/editoriale-quali-armi.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(464(?:-.*)?)",
+   "destination": "/editoriale-fui-straniero-e-mi-accoglieste-2.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(459(?:-.*)?)",
+   "destination": "/editoriale-in-superficie-o-in-profondita.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(449(?:-.*)?)",
+   "destination": "/editoriale-bene-e-male.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(439(?:-.*)?)",
+   "destination": "/editoriale-doni-di-dio.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(428(?:-.*)?)",
+   "destination": "/editoriale-dio-ama-palermo.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(423(?:-.*)?)",
+   "destination": "/editoriale-palermo-ama-palermo.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(394(?:-.*)?)",
+   "destination": "/editoriale-la-cicala.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(388(?:-.*)?)",
+   "destination": "/editoriale-battesimi-5.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(371(?:-.*)?)",
+   "destination": "/editoriale-quando-siamo-nelle-tenebre.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(369(?:-.*)?)",
+   "destination": "/editoriale-giornata-della-raccolta-alimentare-contro-la-fame-in-italia.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(361(?:-.*)?)",
+   "destination": "/editoriale-xxv-incontro-giovanile-interprovinciale.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(357(?:-.*)?)",
+   "destination": "/editoriale-missione-in-albania.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(346(?:-.*)?)",
+   "destination": "/editoriale-il-trofeo-piu-ambito.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(342(?:-.*)?)",
+   "destination": "/editoriale-dove-trovarlo.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(338(?:-.*)?)",
+   "destination": "/editoriale-purche-la-camera-sia-pulita.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(336(?:-.*)?)",
+   "destination": "/editoriale-hai-la-prenotazione.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(330(?:-.*)?)",
+   "destination": "/editoriale-battesimi-6.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(324(?:-.*)?)",
+   "destination": "/editoriale-vent-anni-dopo.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(315(?:-.*)?)",
+   "destination": "/editoriale-le-note-della-fede-al-golden.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(312(?:-.*)?)",
+   "destination": "/editoriale-tempi-difficili.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(305(?:-.*)?)",
+   "destination": "/editoriale-a-costo-della-propria-vita.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(300(?:-.*)?)",
+   "destination": "/editoriale-per-tutto-l-anno.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(294(?:-.*)?)",
+   "destination": "/editoriale-sette-miliardi-di-anime.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(292(?:-.*)?)",
+   "destination": "/editoriale-la-fine-di-gheddafi.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(281(?:-.*)?)",
+   "destination": "/editoriale-la-visita-del-presidente.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(276(?:-.*)?)",
+   "destination": "/editoriale-schiacciati-dai-debiti.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(271(?:-.*)?)",
+   "destination": "/editoriale-battesimi-7.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(268(?:-.*)?)",
+   "destination": "/editoriale-la-benedizione-della-lode.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(259(?:-.*)?)",
+   "destination": "/editoriale-xxv-incontro-regionale-giovanile.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(253(?:-.*)?)",
+   "destination": "/editoriale-in-occasione-dei-150-anni-dell-unita-d-italia.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(250(?:-.*)?)",
+   "destination": "/editoriale-il-sale-della-terra.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(247(?:-.*)?)",
+   "destination": "/editoriale-i-cerchi-in-lega-sono-un-optional-le-ruote-no.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(241(?:-.*)?)",
+   "destination": "/editoriale-battesimi-8.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(239(?:-.*)?)",
+   "destination": "/editoriale-benvenuto-2011.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(238(?:-.*)?)",
+   "destination": "/editoriale-xxiii-incontro-giovanile.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(231(?:-.*)?)",
+   "destination": "/editoriale-il-dono-della-vita.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(227(?:-.*)?)",
+   "destination": "/editoriale-una-serata-diversa.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(224(?:-.*)?)",
+   "destination": "/editoriale-a-a-a-notizia-buona-cercasi.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(220(?:-.*)?)",
+   "destination": "/editoriale-l-albero-si-riconosce-dal-frutto.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(218(?:-.*)?)",
+   "destination": "/editoriale-i-cristiani-gente-comune-o-forse-no.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(210(?:-.*)?)",
+   "destination": "/editoriale-senza-confini.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(205(?:-.*)?)",
+   "destination": "/editoriale-consigli-per-le-vacanze.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(200(?:-.*)?)",
+   "destination": "/editoriale-scb.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(198(?:-.*)?)",
+   "destination": "/editoriale-fuori-con-disonore.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(194(?:-.*)?)",
+   "destination": "/editoriale-orgoglio-o-vergogna.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:p(189(?:-.*)?)",
+   "destination": "/editoriale-tenda-di-evangelizzazione.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-niente-scalpello.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^50(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-qualcosa-da-scoprire.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^49(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-gesu-a-casa-tua.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^48(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-due-domande-importanti.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^47(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-un-altro-compleanno.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^46(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-per-orientarsi.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^45(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-dottrina-cattolica-evangelica.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^89(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-sorte-eterna-chi-non-ha-sentito-gesu.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^76(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-lapocalisse.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^75(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-proverbi.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^62(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-storia-riforma-protestante.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^694(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-musica-chiesa.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^553(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-genitori-figli.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^482(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-conflitti-interpersonali.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^209(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-breve-storia-musica-cristiana.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^80(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-donazione-organi.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^79(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-rapporto-di-coppia.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^78(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-anni-difficili.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^77(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-solitudine.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^57(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-sofferenze.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^56(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-dubbio-interiore.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^55(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-dipendenze.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^54(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-depressione.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^53(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-delusioni-servizio-cristiano.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^52(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-affanni-vita.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^51(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-lot.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^208(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-sansone.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^207(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/blog-arca-del-patto.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^280(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-con-l-aiuto-di-dio.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^938(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-aperti-nonostante-tutto.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^937(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-tempo-di-preghiera.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^936(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-porte-aperte-o-meglio-socchiuse.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^910(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-verso-la-fase-due.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^900(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-comunicazione.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^877(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-un-grande-passo-per-l-umaniita.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^839(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-lasciate-che-i-bambini-vengano-a-me.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^833(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-vittoria-o-sconfitta.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^782(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-cristianesimo-fai-da-te.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^774(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-si-riprende.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^771(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-talvolta-i-sogni-si-avverano.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^734(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-xxxii-incontro-regionale-giovanile-delle-chiese-a-d-i-della.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^731(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-anche-un-vangelo-light.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^726(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-capitale-di-quale-cultura.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^714(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-un-ministero-per-la-solitudine.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^713(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-xxx-incontro-giovanile-interprovinciale.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^705(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-ieri-oggi-domani.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^691(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-il-coraggio-della-coerenza.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^664(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-per-raggiungerne-quanti-piu-possibile.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^656(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-il-nostro-8-aprile.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^647(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-il-dono-di-dio.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^642(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-vicini-a-chi-e-lontano.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^633(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-palermo-la-cultura-i-valori-della-fede.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^626(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-il-miracolo-della-pentecoste.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^622(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-xxix-incontro-giovanile-interprovinciale.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^616(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-da-tutte-le-nazioni.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^601(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-a-mondello.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^593(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-battesimi.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^589(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-in-giro-per-la-citta.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^587(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-fui-straniero-e-mi-accoglieste.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^584(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-smart-people.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^581(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-sacro-e-profano.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^572(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-xxx-incontro-regionale-giovanile-delle-chiese-a-d-i-della-si.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^569(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-battesimi-2.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^559(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-due-contributi-interessanti.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^555(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-xxviii-incontro-giovanile-interprovinciale.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^551(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-un-precursore-della-riforma.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^548(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-culto-di-lode-ed-evangelizzazione.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^546(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-quel-che-nuoce-veramente.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^540(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-la-nostra-gara.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^537(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-bisogni-veri-e-necessita-indotte.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^531(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-battesimi-3.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^520(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-vita-in-abbondanza.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^511(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-emergenza-senza-fine.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^505(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-rinnovata-speranza.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^496(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-per-non-dimenticare.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^494(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-le-stragi-sono-tutte-uguali.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^490(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-quota-centomila.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^486(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-battesimi-4.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^476(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-quali-armi.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^468(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-fui-straniero-e-mi-accoglieste-2.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^464(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-in-superficie-o-in-profondita.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^459(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-bene-e-male.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^449(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-doni-di-dio.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^439(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-dio-ama-palermo.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^428(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-palermo-ama-palermo.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^423(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-la-cicala.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^394(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-battesimi-5.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^388(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-quando-siamo-nelle-tenebre.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^371(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-giornata-della-raccolta-alimentare-contro-la-fame-in-italia.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^369(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-xxv-incontro-giovanile-interprovinciale.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^361(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-missione-in-albania.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^357(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-il-trofeo-piu-ambito.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^346(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-dove-trovarlo.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^342(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-purche-la-camera-sia-pulita.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^338(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-hai-la-prenotazione.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^336(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-battesimi-6.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^330(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-vent-anni-dopo.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^324(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-le-note-della-fede-al-golden.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^315(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-tempi-difficili.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^312(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-a-costo-della-propria-vita.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^305(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-per-tutto-l-anno.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^300(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-sette-miliardi-di-anime.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^294(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-la-fine-di-gheddafi.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^292(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-la-visita-del-presidente.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^281(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-schiacciati-dai-debiti.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^276(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-battesimi-7.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^271(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-la-benedizione-della-lode.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^268(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-xxv-incontro-regionale-giovanile.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^259(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-in-occasione-dei-150-anni-dell-unita-d-italia.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^253(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-il-sale-della-terra.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^250(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-i-cerchi-in-lega-sono-un-optional-le-ruote-no.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^247(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-battesimi-8.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^241(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-benvenuto-2011.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^239(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-xxiii-incontro-giovanile.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^238(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-il-dono-della-vita.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^231(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-una-serata-diversa.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^227(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-a-a-a-notizia-buona-cercasi.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^224(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-l-albero-si-riconosce-dal-frutto.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^220(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-i-cristiani-gente-comune-o-forse-no.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^218(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-senza-confini.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^210(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-consigli-per-le-vacanze.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^205(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-scb.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^200(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-fuori-con-disonore.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^198(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-orgoglio-o-vergogna.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^194(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/editoriale-tenda-di-evangelizzazione.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "id",
+     "value": "^189(:.*)?$"
+    },
+    {
+     "type": "query",
+     "key": "view",
+     "value": "article"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/galleria.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "option",
+     "value": "com_phocagallery"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/culti.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "option",
+     "value": "com_phocadownload"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/contatti.html",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "option",
+     "value": "com_contact"
+    }
+   ]
+  },
+  {
+   "source": "/index.php",
+   "destination": "/",
+   "statusCode": 301,
+   "has": [
+    {
+     "type": "query",
+     "key": "option",
+     "value": "com_xmap"
+    }
+   ]
+  },
+  {
+   "source": "/dai-nostri-culti/43-registrazione-audio-dei-culti/:p(.*2009.*)",
+   "destination": "/archivio-culti.html#2009",
+   "statusCode": 301
+  },
+  {
+   "source": "/dai-nostri-culti/43-registrazione-audio-dei-culti/:p(.*2010.*)",
+   "destination": "/archivio-culti.html#2010",
+   "statusCode": 301
+  },
+  {
+   "source": "/dai-nostri-culti/43-registrazione-audio-dei-culti/:p(.*2011.*)",
+   "destination": "/archivio-culti.html#2011",
+   "statusCode": 301
+  },
+  {
+   "source": "/dai-nostri-culti/43-registrazione-audio-dei-culti/:p(.*2012.*)",
+   "destination": "/archivio-culti.html#2012",
+   "statusCode": 301
+  },
+  {
+   "source": "/dai-nostri-culti/43-registrazione-audio-dei-culti/:p(.*2013.*)",
+   "destination": "/archivio-culti.html#2013",
+   "statusCode": 301
+  },
+  {
+   "source": "/dai-nostri-culti/43-registrazione-audio-dei-culti/:p(.*2014.*)",
+   "destination": "/archivio-culti.html#2014",
+   "statusCode": 301
+  },
+  {
+   "source": "/dai-nostri-culti/43-registrazione-audio-dei-culti/:p(.*2015.*)",
+   "destination": "/archivio-culti.html#2015",
+   "statusCode": 301
+  },
+  {
+   "source": "/dai-nostri-culti/43-registrazione-audio-dei-culti/:p(.*2016.*)",
+   "destination": "/archivio-culti.html#2016",
+   "statusCode": 301
+  },
+  {
+   "source": "/dai-nostri-culti/43-registrazione-audio-dei-culti/:p(.*2017.*)",
+   "destination": "/archivio-culti.html#2017",
+   "statusCode": 301
+  },
+  {
+   "source": "/dai-nostri-culti/43-registrazione-audio-dei-culti/:p(.*2018.*)",
+   "destination": "/archivio-culti.html#2018",
+   "statusCode": 301
+  },
+  {
+   "source": "/dai-nostri-culti/43-registrazione-audio-dei-culti/:p(.*2019.*)",
+   "destination": "/archivio-culti.html#2019",
+   "statusCode": 301
+  },
+  {
+   "source": "/dai-nostri-culti/43-registrazione-audio-dei-culti/:p(.*2020.*)",
+   "destination": "/archivio-culti.html#2020",
+   "statusCode": 301
+  },
+  {
+   "source": "/dai-nostri-culti/43-registrazione-audio-dei-culti/:p(.*2021.*)",
+   "destination": "/archivio-culti.html#2021",
+   "statusCode": 301
+  },
+  {
+   "source": "/dai-nostri-culti/43-registrazione-audio-dei-culti/:p(.*2022.*)",
+   "destination": "/archivio-culti.html#2022",
+   "statusCode": 301
+  },
+  {
+   "source": "/dai-nostri-culti/43-registrazione-audio-dei-culti/:p(.*2023.*)",
+   "destination": "/archivio-culti.html#2023",
+   "statusCode": 301
+  },
+  {
+   "source": "/dai-nostri-culti/43-registrazione-audio-dei-culti/:p(.*2024.*)",
+   "destination": "/archivio-culti.html#2024",
+   "statusCode": 301
+  },
+  {
+   "source": "/dai-nostri-culti/43-registrazione-audio-dei-culti/:path*",
+   "destination": "/archivio-culti.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/dai-nostri-culti/:path*",
+   "destination": "/culti.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/dai-nostri-culti",
+   "destination": "/culti.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali",
+   "destination": "/editoriali.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/editoriali/:path*",
+   "destination": "/editoriali.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici",
+   "destination": "/blog.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/approfondimenti-biblici/:path*",
+   "destination": "/blog.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/album-fotografico",
+   "destination": "/galleria.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/album-fotografico/:path*",
+   "destination": "/galleria.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/attivita",
+   "destination": "/attivita.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/attivita/:path*",
+   "destination": "/attivita.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/orari-riunioni",
+   "destination": "/attivita.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/orari-riunioni/:path*",
+   "destination": "/attivita.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/multimedia",
+   "destination": "/culti.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/multimedia/:path*",
+   "destination": "/culti.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/download",
+   "destination": "/culti.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/download/:path*",
+   "destination": "/culti.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/comunita",
+   "destination": "/chi-siamo.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/comunita/:path*",
+   "destination": "/chi-siamo.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/lineamenti-dottrinali",
+   "destination": "/chi-siamo.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/lineamenti-dottrinali/:path*",
+   "destination": "/chi-siamo.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/le-adi",
+   "destination": "/chi-siamo.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/le-adi/:path*",
+   "destination": "/chi-siamo.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/dove-siamo",
+   "destination": "/contatti.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/dove-siamo/:path*",
+   "destination": "/contatti.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/contattaci",
+   "destination": "/contatti.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/contattaci/:path*",
+   "destination": "/contatti.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/info-utilizzo-cookies",
+   "destination": "/cookie-policy.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/info-utilizzo-cookies/:path*",
+   "destination": "/cookie-policy.html",
+   "statusCode": 301
+  },
+  {
+   "source": "/home",
+   "destination": "/",
+   "statusCode": 301
+  },
+  {
+   "source": "/home/:path*",
+   "destination": "/",
+   "statusCode": 301
+  },
+  {
+   "source": "/web-link",
+   "destination": "/",
+   "statusCode": 301
+  },
+  {
+   "source": "/web-link/:path*",
+   "destination": "/",
+   "statusCode": 301
+  },
+  {
+   "source": "/mappa-del-sito",
+   "destination": "/",
+   "statusCode": 301
+  },
+  {
+   "source": "/mappa-del-sito/:path*",
+   "destination": "/",
+   "statusCode": 301
+  },
+  {
+   "source": "/administrator",
+   "destination": "/",
+   "statusCode": 301
+  },
+  {
+   "source": "/administrator/:path*",
+   "destination": "/",
+   "statusCode": 301
+  },
+  {
+   "source": "/component/:path*",
+   "destination": "/",
+   "statusCode": 301
+  },
+  {
+   "source": "/index.php/:path*",
+   "destination": "/",
+   "statusCode": 301
+  },
+  {
+   "source": "/index.php",
+   "destination": "/",
+   "statusCode": 301
+  }
+ ]
+}
