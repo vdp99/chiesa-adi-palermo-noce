@@ -24,9 +24,9 @@
 
   function parseAudio(id, files) {
     return files
-      .filter(f => /\.mp3$/i.test(f.name) && f.source === 'original')
+      .filter(f => /\.(mp3|m4a|mp4)$/i.test(f.name) && f.source === 'original')
       .map(f => {
-        const base = f.name.replace(/\.mp3$/i, '').split('/').pop();
+        const base = f.name.replace(/\.(mp3|m4a|mp4)$/i, '').split('/').pop();
         const m = base.match(/^(\d{4}-\d{2}-\d{2})\s*(.*)$/);
         return {
           day: m ? m[1] : base,
