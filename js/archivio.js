@@ -6,7 +6,7 @@
 (function () {
   const PREFIX = 'adipalermonoce-culti-';
   const YEARS = [];
-  for (let y = 2025; y >= 2009; y--) YEARS.push(y);
+  for (let y = Math.max(2026, new Date().getFullYear()); y >= 2009; y--) YEARS.push(y);
   const MESI = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'];
 
   const yearsEl = document.getElementById('archYears');
